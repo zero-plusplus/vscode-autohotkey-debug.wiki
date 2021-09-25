@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Installation]]
+* [[Usage]]
 * [[MetaVariable]]
 * [[Debug configurations]]
   * [[Launch Mode]]
