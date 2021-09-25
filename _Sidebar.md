@@ -8,3 +8,4 @@
 * Features
   * [[Data inspection]]
   * [[Call stack]]
+  * [[Watch expression]]
