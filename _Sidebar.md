@@ -9,3 +9,4 @@
   * [[Data inspection]]
   * [[Call stack]]
   * [[Watch expression]]
+  * [[Loaded scripts]]
