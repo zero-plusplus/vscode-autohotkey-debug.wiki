@@ -1,5 +1,4 @@
-
-![data-inspection](https://github.com/zero-plusplus/vscode-autohotkey-debug/blob/master/image/data-inspection.gif)
+![data-inspection](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/image/data-inspection.gif)
 
 You can check the data of the variables. Also check the type name by hovering over the variable name.
 
