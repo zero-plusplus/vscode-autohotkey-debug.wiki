@@ -10,3 +10,4 @@
   * [[Call stack]]
   * [[Watch expression]]
   * [[Loaded scripts]]
+  * [[Breakpoint]]
