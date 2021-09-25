@@ -7,3 +7,4 @@
   * [[Attach Mode]]
 * Features
   * [[Data inspection]]
+  * [[Call stack]]
