@@ -13,3 +13,4 @@
   * [[Breakpoint]]
     * [[Conditional breakpoint]]
     * [[Hit conditional breakpoint]]
+    * [[Log point]]
