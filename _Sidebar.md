@@ -11,3 +11,4 @@
   * [[Watch expression]]
   * [[Loaded scripts]]
   * [[Breakpoint]]
+    * [[Conditional breakpoint]]
