@@ -16,3 +16,4 @@
     * [[Log point]]
   * [[Debug console]]
   * [[IntelliSense in debugging]]
+  * [[PerfTips]]
