@@ -2,6 +2,7 @@
 
 Displays a list of the current call stack. When selected, the variables in that call stack will be displayed in the [[Data inspection]].
 
+## Pause reason
 It also displays the reason why the script is currently stopped.
 There are three stop reasons as follows.
 * `PAUSE` - Executed pause
