@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Usage]]
-* [[MetaVariable]]
+* [[Meta variable]]
 * [[Debug configurations]]
   * [[Launch Mode]]
   * [[Attach Mode]]
