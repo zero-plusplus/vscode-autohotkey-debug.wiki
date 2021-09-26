@@ -1,10 +1,10 @@
 * [[Home]]
 * [[Installation]]
 * [[Usage]]
-* [[Meta variable]]
 * [[Debug configurations]]
   * [[Launch Mode]]
   * [[Attach Mode]]
+* [[Meta variable]]
 * Features
   * [[Data inspection]]
   * [[Call stack]]
