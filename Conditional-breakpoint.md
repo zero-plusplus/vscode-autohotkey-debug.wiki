@@ -93,11 +93,11 @@ a > b                 ; greater than
 a >= b                ; greater than equals
 ```
 
-### is operator
+### `is` operator
 The is operator determines whether or not the left-hand side is related to the right-hand side.
 
 The following is a basic type check.
-```
+```ahk
 a is "undefined" ; Determines whether a variable is uninitialized or not
 a is "string"    ; e.g. "string"
 a is "number"    ; e.g. 123, 123.456, 0x123 or 123e+4
@@ -123,9 +123,12 @@ a is "float:like"    ; e.g. 123.456, "123.456"
 
 a is "object:CLASSNAME" ; This is explained as follows
 ```
+
 The above `a is "string:time"` is realized by [Data.parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse), so please check there.
 
-The result can be inverted by adding "not" after "is" as follows.
+The CLASSNAME in `a is "object:CLASSNAME"` can be checked by looking at the value of the [[Data inspection]]. Note that this is internal data of the AutoHotkey debugger and does not necessarily match the `__class` property that the instance has.
+
+To invert the above result, use `is` followed by `not`.
 ```ahk
 a is not "string"
 ```
