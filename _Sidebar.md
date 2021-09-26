@@ -12,3 +12,4 @@
   * [[Loaded scripts]]
   * [[Breakpoint]]
     * [[Conditional breakpoint]]
+    * [[Hit conditional breakpoint]]
