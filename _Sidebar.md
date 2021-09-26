@@ -14,3 +14,4 @@
     * [[Conditional breakpoint]]
     * [[Hit conditional breakpoint]]
     * [[Log point]]
+  * [[IntelliSense in debugging]]
