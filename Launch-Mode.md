@@ -136,7 +136,7 @@ This is a simple mode to debug the specified script.
     <th>Type</th>
     <th>Description</th>
 </tr>
-<tr>
+<tr id="useIntelliSenseInDebugging">
     <td>useIntelliSenseInDebugging</td>
     <td>boolean</td>
     <td>
