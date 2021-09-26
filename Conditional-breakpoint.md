@@ -144,3 +144,10 @@ To reverse the above result, prefix `in` with `not`.
 ```ahk
 "key" not in object
 ```
+
+## logical_operator
+This operators is same AutoHotkey.
+```ahk
+a == b && countof c == 3
+a == b || c == d
+```
