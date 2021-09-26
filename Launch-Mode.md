@@ -136,8 +136,8 @@ This is a simple mode to debug the specified script.
     <th>Type</th>
     <th>Description</th>
 </tr>
-<tr id="useIntelliSenseInDebugging">
-    <td>useIntelliSenseInDebugging</td>
+<tr>
+    <td id="useIntelliSenseInDebugging">useIntelliSenseInDebugging</td>
     <td>boolean</td>
     <td>
         Enable / disable <a href="#intellisense-in-debugging">IntelliSense in Debugging</a>. If you have installed another extension that supports IntelliSense, it is recommended to disable this feature.<br />
