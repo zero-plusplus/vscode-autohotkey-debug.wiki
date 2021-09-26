@@ -140,7 +140,7 @@ This is a simple mode to debug the specified script.
     <td>useIntelliSenseInDebugging</td>
     <td>boolean</td>
     <td>
-        Enable / disable <a href="#intellisense-in-debugging">IntelliSense in Debugging</a>. If you have installed another extension that supports IntelliSense, it is recommended to disable this feature.<br />
+        Enable / disable [[IntelliSense in Debugging]]. If you have installed another extension that supports IntelliSense, it is recommended to disable this feature.<br />
     <strong>default: <code>true</code></strong>
     </td>
 </tr>
@@ -148,7 +148,7 @@ This is a simple mode to debug the specified script.
     <td rowspan="3">usePerfTips</td>
     <td>boolean</td>
     <td>
-        Enable / disable <a href="#perftips-optional">PerfTips</a>.<br />
+        Enable / disable [[PerfTips]].<br />
         <strong>default: <code>false</code></strong>
     </td>
 </tr>
@@ -169,7 +169,7 @@ This is a simple mode to debug the specified script.
     <td><code>usePerfTips.format</code></td>
     <td>string</td>
     <td>
-        Content to be displayed. See the Log point's <a href="#embedding-value">Embedding value</a> for instructions on how to embed the variables.<br />
+        Content to be displayed. See the Log point's [[Embedding value|Log-point#Embedding value]]</a> for instructions on how to embed the variables.<br />
         e.g. <code>"{{elapsedTime_s}}s elapsed."</code>
     </td>
 </tr>
@@ -194,7 +194,7 @@ This is a simple mode to debug the specified script.
     <td>boolean</td>
     <td>
         <strong>Note that if you enable, debug startup is slow.</strong><br /><br />
-        Enable / disable <a href="#debug-directive-optional">Debug directive</a>.<br />
+        Enable / disable [[Debug directive]].<br />
         <strong>default: <code>false</code></strong>
     </td>
 </tr>
@@ -205,17 +205,17 @@ This is a simple mode to debug the specified script.
 <tr>
     <td><code>useDebugDirective.useBreakpointDirective</code></td>
     <td>boolean</td>
-    <td>Enable / disable <a href="#breakpoint-directive">Breakpoint directive</a>.</td>
+    <td>Enable / disable [[Breakpoint directive]].</td>
 </tr>
 <tr>
     <td><code>useDebugDirective.useOutputDirective</code></td>
     <td>boolean</td>
-    <td>Enable / disable <a href="#output-directive">Output directive</a>.</td>
+    <td>Enable / disable [[Output directive]].</td>
 </tr>
 <tr>
     <td><code>useUIAVersion</code></td>
     <td>boolean</td>
-    <td>If set to <code>true</code>, debugging of the <a href="https://www.autohotkey.com/docs/Program.htm#Installer_uiAccess">UIA version of AutoHotkey</a> will be possible. Unlike normal debugging, there are some limitations. Please check them <a href=#about-uia-version-of-autohotkey>here</a>.<br />
+    <td>If set to <code>true</code>, debugging of the <a href="https://www.autohotkey.com/docs/Program.htm#Installer_uiAccess">UIA version of AutoHotkey</a> will be possible. Unlike normal debugging, there are some limitations. Please check them [[here|About-UIA-version]].<br />
     If you don't know about UIA, you don't need to worry about this setting.<br />
     <strong>default: <code>false</code><strong>
     </td>
