@@ -14,7 +14,118 @@ operand ::= [<prefix_operator>] (<value> | <variable>)
 variable ::= <variable_name> { "[" <operand> "]" | "." <variable_name> }
 variable_name ::= [\w_#$@]+
 value ::= <string> | <number>
+prefix_operator ::= "countof"
 comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in "
 logical_operator ::= "&&" | "||"
-prefix_operator ::= "countof"
+
+```
+
+# Rules
+# string
+The syntax is the same as in AutoHotkey, except that v2 allows strings with single quotation marks.
+
+```ahk
+"string"
+'string'
+```
+
+# number
+The syntax is the same as in AutoHotkey.
+
+```ahk
+123
+123.456
+0x123
+123e+4
+```
+
+# variable
+The syntax is almost identical to that of AutoHotkey.
+
+```
+variable
+object.key
+object["key"]
+array[1]
+
+
+object.key["key"][1] ; The above can also be combined to specify deep child elements
+```
+
+Simple dynamic keying can be done using variable.
+```
+object[variable]
+```
+
+Expressions are not supported, so the following are invalid.
+```
+arr[1 + 2]
+```
+
+## prefix_operator
+### countof
+Returns the number of values specified to the right.
+
+The number to be returned depends on the value and is as follows.
+* `string`, `number` - Returns the length of a string. This is the same as the [StrLen](https://www.autohotkey.com/docs/commands/StrLen.htm) function
+* `object`, `array` - Returns the number of elements. This is the same as the [count](https://www.autohotkey.com/docs/objects/Object.htm#Count) method.
+
+```
+countof "abc" 
+countof object 
+countof array
+```
+
+## comparison_operator
+A number of comparison operators are provided to compare two values. Most are similar to AutoHotkey. There are additional useful operators that it does not have.
+
+The following are the basic comparison operators
+```
+a = b                 ; equals (case in-sensitive)
+a != b                ; not equals (case in-sensitive)
+a == b                ; equals (case sensitive)
+a !== b               ; not equals (case sensitive)
+a ~= b                ; regex match
+a !~ b                ; not regex match
+a < b                 ; less than
+a <= b                ; less than equals
+a > b                 ; greater than
+a >= b                ; greater than equals
+```
+
+### is operator
+The is operator determines whether or not the left-hand side is related to the right-hand side.
+
+The following is a basic type check.
+```
+a is "undefined" ; Determines whether a variable is uninitialized or not
+a is "string"    ; e.g. "string"
+a is "number"    ; e.g. 123, 123.456, 0x123 or 123e+4
+a is "integer"   ; or "int". e.g. 123
+a is "float"     ; e.g. 123.456
+a is "primitive" ; Determine whether it is a string or a number
+a is "object"    ; e.g. {}, [] or any other object
+```
+
+To apply more detailed determination, follow `:` with a word, as follows.
+```ahk
+a is "string:alpha" ; same as `a ~= "^[a-zA-Z]+$"`. e.g. "abc" 
+a is "string:alnum" ; same as `a ~= "^[a-zA-Z0-9]+$"`. e.g. "abc123"
+a is "string:hex"   ; same as `a ~= "^0x[0-9a-fA-F]+". e.g. "0x123"
+a is "string:upper" ; same as `a ~= "^[A-Z]+$". e.g. "ABC"
+a is "string:lower" ; same as `a ~= "^[a-z]+$". e.g. "abc"
+a is "string:space" ; same as `a ~= "^\s+$"`. e.g. " "
+a is "string:time"  ; e.g. "01 Jan 1970 00:00:00 GMT"
+
+a is "number:like"   ; e.g. "123", "123.456", "0x123", "123e+4"
+a is "integer:like"  ; or "int:like". e.g. 123, "123"
+a is "float:like"    ; e.g. 123.456, "123.456"
+
+a is "object:CLASSNAME" ; This is explained as follows
+```
+The above `a is "string:time"` is realized by [Data.parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse), so please check there.
+
+The result can be inverted by adding "not" after "is" as follows.
+```ahk
+a is not "string"
 ```
