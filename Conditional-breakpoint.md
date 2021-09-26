@@ -132,3 +132,15 @@ To invert the above result, use `is` followed by `not`.
 ```ahk
 a is not "string"
 ```
+
+### `in` operator
+Determines whether the right-hand side has the key specified in the left-hand side. This includes inherited keys.
+
+```ahk
+"key" in object
+```
+
+To reverse the above result, prefix `in` with `not`.
+```ahk
+"key" not in object
+```
