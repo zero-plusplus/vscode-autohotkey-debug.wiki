@@ -71,8 +71,8 @@ The number to be returned depends on the value and is as follows.
 * `object`, `array` - Returns the number of elements. This is the same as the [count](https://www.autohotkey.com/docs/objects/Object.htm#Count) method.
 
 ```
-countof "abc" 
-countof object 
+countof "abc"
+countof object
 countof array
 ```
 
@@ -109,7 +109,7 @@ a is "object"    ; e.g. {}, [] or any other object
 
 To apply more detailed determination, follow `:` with a word, as follows.
 ```ahk
-a is "string:alpha" ; same as `a ~= "^[a-zA-Z]+$"`. e.g. "abc" 
+a is "string:alpha" ; same as `a ~= "^[a-zA-Z]+$"`. e.g. "abc"
 a is "string:alnum" ; same as `a ~= "^[a-zA-Z0-9]+$"`. e.g. "abc123"
 a is "string:hex"   ; same as `a ~= "^0x[0-9a-fA-F]+". e.g. "0x123"
 a is "string:upper" ; same as `a ~= "^[A-Z]+$". e.g. "ABC"
