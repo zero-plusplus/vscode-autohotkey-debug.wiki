@@ -17,3 +17,4 @@
   * [[Debug console]]
   * [[IntelliSense in debugging]]
   * [[PerfTips]]
+  * [[Debug directive]]
