@@ -5,7 +5,7 @@ Since this feature does not exist in the AutoHotkey debugger, it is handled by t
 * It takes a little time to interpret the conditions, so it is not suitable for loops that exceed several thousand. In this case, it is recommended to set the condition in the AutoHotkey script and set a normal breakpoint
 
 # Syntax
-This language is defined by BNF as follows (Same for v2). However, since this is difficult to understand by itself, [[lessons]] are provided.
+This language is defined by BNF as follows (Same for v2). However, since this is difficult to understand by itself, [[lessons|Conditional-breakpoint-lesson]] are provided.
 
 ```
 expressions ::= <expression> { <logical_operator> <expression> }
