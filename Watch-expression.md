@@ -2,4 +2,4 @@
 
 Displays the value of the specified variable.
 
-Check [here](VariableName) for how to specify the variable name.
+Check [[here|Conditional-breakpoint#variable]] for how to specify the variable name.
