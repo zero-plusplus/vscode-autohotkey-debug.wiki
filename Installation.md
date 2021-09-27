@@ -7,4 +7,4 @@ This extension will look for the AutoHotkey runtime to use for debugging as foll
 * v1: `C:/Program Files/AutoHotkey/AutoHotkey.exe`
 * v2: `C:/Program Files/AutoHotkey/v2/AutoHotkey.exe`
 
-If you want to place the runtime in a different location, or use a different variant of the runtime such as AutoHotkey_H, set the `runtime` attribute in launch.json.
+If you want to place the runtime in a different location, or use a different variant of the runtime such as AutoHotkey_H, set the [[runtime|Launch-Mode]] attribute in launch.json.
