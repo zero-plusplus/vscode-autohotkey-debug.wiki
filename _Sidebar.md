@@ -5,7 +5,7 @@
   * [[Launch Mode]]
   * [[Attach Mode]]
 * [[Meta variable]]
-* Features
+* [[Features]]
   * [[Data inspection]]
   * [[Call stack]]
   * [[Watch expression]]
