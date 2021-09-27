@@ -2,7 +2,7 @@
 
 **This is a preview version. Specifications are subject to change. Also need to search for directive comments slows down performance at startup.**
 
-Set a `Hidden breakpoint` in the position of the directive. Unlike [Breakpoint](#breakpoint), it is not displayed in the UI and cannot be changed.
+Set a `Hidden breakpoint` in the position of the directive. Unlike [[Breakpoint]], it is not displayed in the UI and cannot be changed.
 
 This extension recognizes comments that follow the following rules as Breakpoint directive.
 ```md
