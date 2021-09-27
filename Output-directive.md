@@ -19,7 +19,6 @@ This extension recognizes comments that follow the following rules as Output dir
     * `=>` - A line feed code is placed at the end of the `MESSAGE`
     * `->|` or `=>|` - The same as for each operator, but it suppresses the automatic removal of leading whitespace
 * `MESSAGE` - See Log point's [[Embedding value|Log-point#embedding-value]]
-e.g.
 
 The following is an example of a valid directive.
 ```md
