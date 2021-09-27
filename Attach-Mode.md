@@ -9,6 +9,8 @@ The following settings are exactly the same as in [[Launch mode]].
 * `usePerfTips`
 * `useDebugDirective`
 * `useAutoJumpToError`
+* `skipFiles`
+* `skipFunctions`
 * `extends`
 
 The following are not supported in `attach` mode.

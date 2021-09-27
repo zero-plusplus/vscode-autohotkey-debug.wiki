@@ -128,6 +128,16 @@ This is a simple mode to debug the specified script.
     </td>
 </tr>
 <tr>
+    <td>skipFiles</td>
+    <td>array</td>
+    <td>Array of absolute file paths to skip when executing steps. The path corresponds to <a href="https://www.npmjs.com/package/fast-glob">glob</a>.</td>
+</tr>
+<tr>
+    <td>skipFunctions</td>
+    <td>array</td>
+    <td>Array of functions names to skip when executing steps. The name corresponds to <a href="https://www.npmjs.com/package/matcher">wildcard</a>.</td>
+</tr>
+<tr>
     <td>extends</td>
     <td>string</td>
     <td>Specifies the `name` attribute of another configuration. Inherits all attributes of the matched configuration.</td>
