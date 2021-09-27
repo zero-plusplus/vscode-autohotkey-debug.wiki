@@ -42,7 +42,7 @@ The syntax is the same as in AutoHotkey.
 # variable
 The syntax is almost identical to that of AutoHotkey.
 
-```
+```ahk
 variable
 object.key
 object["key"]
@@ -52,12 +52,12 @@ object.key["key"][1] ; The above can also be combined to specify deep child elem
 ```
 
 Simple dynamic keying can be done using variable.
-```
+```ahk
 object[variable]
 ```
 
 Expressions are not supported, so the following are invalid.
-```
+```ahk
 arr[1 + 2]
 ```
 
@@ -72,7 +72,7 @@ The number to be returned depends on the value and is as follows.
 * `string`, `number` - Returns the length of a string. This is the same as the [StrLen](https://www.autohotkey.com/docs/commands/StrLen.htm) function
 * `object`, `array` - Returns the number of elements. This is the same as the [count](https://www.autohotkey.com/docs/objects/Object.htm#Count) method.
 
-```
+```ahk
 countof "abc"
 countof object
 countof array
@@ -82,7 +82,7 @@ countof array
 A number of comparison operators are provided to compare two values. Most are similar to AutoHotkey. There are additional useful operators that it does not have.
 
 The following are the basic comparison operators
-```
+```ahk
 a = b                 ; equals (case in-sensitive)
 a != b                ; not equals (case in-sensitive)
 a == b                ; equals (case sensitive)
