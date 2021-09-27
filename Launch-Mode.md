@@ -127,6 +127,11 @@ This is a simple mode to debug the specified script.
         <strong>default: <code>false</code><strong>
     </td>
 </tr>
+<tr>
+    <td>extends</td>
+    <td>string</td>
+    <td>Specifies the `name` attribute of another configuration. Inherits all attributes of the matched configuration.</td>
+</tr>
 </table>
 
 # Advanced configuration
