@@ -4,6 +4,6 @@ You can check the data of the variables. Also check the type name by hovering ov
 
 If the variable is an object, the value is a `ClassName` and summary of its children. e.g. `ClassName {field: "value"}`, `Object(3) [1, 2, 3]`
 
-You can click on it to see its children. The max number of child elements can be set by `maxChildren` in [[launch.json|Launch-Mode]].
+You can click on it to see its children. The max number of child elements can be set by [[maxChildren|Launch-Mode]] in launch.json.
 
  `ClassName` is used in the `is` operator for [[Conditional breakpoint]]. Note that this name is what the debug adapter is aware of and may be different from the `__Class` field.
