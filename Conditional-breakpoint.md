@@ -11,7 +11,7 @@ This language is defined by BNF as follows (Same for v2). However, since this is
 expressions ::= <expression> { <logical_operator> <expression> }
 expression ::= <operand> {<comparison_operator> <operand>}
 operand ::= [<prefix_operator>] (<value> | <variable>)
-variable ::= <variable_name> { "[" <operand> "]" | "." <variable_name> }
+variable ::= (<variable_name> { "[" <operand> "]" | "." <variable_name> }) | <meta_variable>
 variable_name ::= [\w_#$@]+
 value ::= <string> | <number>
 prefix_operator ::= "countof"
@@ -60,6 +60,9 @@ Expressions are not supported, so the following are invalid.
 ```
 arr[1 + 2]
 ```
+
+## meta_variable
+See [[Meta variable]].
 
 ## prefix_operator
 ### countof
