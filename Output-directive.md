@@ -1,5 +1,6 @@
-
 ![output-directive](image/output-directive.gif)
+
+**This is a preview version. Specifications are subject to change. Also need to search for directive comments slows down performance at startup.**
 
 Similar to the [[Breakpoint directive]], but limited to [[Log point]]. Instead, a grouping feature has been added.
 
