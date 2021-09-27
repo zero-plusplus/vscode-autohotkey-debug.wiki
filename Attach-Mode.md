@@ -1,6 +1,6 @@
-**This mode has the same [limitations](#about-uia-version-of-autohotkey) as when using `useUIAVersion` of `launch` mode. Also, it cannot be attached to the UIA version of AutoHotkey.**
+**This mode has the same [[limitations|About-Uia-Version]] as when using `useUIAVersion` of `launch` mode. Also, it cannot be attached to the UIA version of AutoHotkey.**
 
-The following settings are exactly the same as in [[launch mode]].
+The following settings are exactly the same as in [[Launch mode]].
 * `hostname`
 * `port`
 * `maxChildren`
