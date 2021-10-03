@@ -130,12 +130,20 @@ This is a simple mode to debug the specified script.
 <tr>
     <td>skipFiles</td>
     <td>array</td>
-    <td>Array of absolute file paths to skip when executing steps. The path corresponds to <a href="https://www.npmjs.com/package/fast-glob">glob</a>.</td>
+    <td>
+      <b>Note that the skipping process is technically slow, so if large loops are involved, there will be more than a few seconds of waiting time.</b><br /><br />
+      Array of absolute file paths to skip when executing steps. 
+      For detailed instructions, see [[here|skipFiles]].
+    </td>
 </tr>
 <tr>
     <td>skipFunctions</td>
     <td>array</td>
-    <td>Array of functions names to skip when executing steps. The name corresponds to <a href="https://www.npmjs.com/package/matcher">wildcard</a>.</td>
+    <td>
+      <b>Note that the skipping process is technically slow, so if large loops are involved, there will be more than a few seconds of waiting time.</b><br /><br />
+      Array of functions names to skip when executing steps.
+      For detailed instructions, see [[here|skipFunctions]].
+    </td>
 </tr>
 <tr>
     <td>extends</td>
