@@ -1,5 +1,3 @@
 You will need to learn about [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) to change the debug configurations.
 
-The configuration depends on the debug modes.
-
-The debug modes includes the basic [[launch mode]] and the [[attach mode]], which is unnecessary for most people. See each page for a description of each mode and its configurations.
+There are two debug modes, [[launch|Launch-Mode]] and [[attach|Attach-Mode]]. The configuration for each mode is a little different, so please refer to the respective page.
