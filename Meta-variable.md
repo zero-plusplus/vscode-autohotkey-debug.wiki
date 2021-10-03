@@ -1,7 +1,8 @@
 The debugger adapter may have more useful information than the AutoHotkey debugger.
-The way to access that information is through meta variable.
 
-Meta variable can be used in any features where variables are available. Specifically, it can be used for the following features.
+Meta variable is a variable to access this information and is enclosed in curly brackets such as `{hitCount}` to distinguish it from AutoHotkey variable.
+
+It can be used for the following features.
 * [[Watch expression]]
 * [[Log point]]
 * [[PerfTips]]
@@ -9,7 +10,7 @@ Meta variable can be used in any features where variables are available. Specifi
     * [[Breakpoint directive]]
     * [[Output directive]]
 
-Meta variable is enclosed in curly brackets to distinguish them from regular variable.
+
 <table>
 <tr>
     <th>Name</th>
