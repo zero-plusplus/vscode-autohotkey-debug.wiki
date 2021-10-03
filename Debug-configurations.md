@@ -1,4 +1,4 @@
-You will need to learn about [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) to change the debug settings.
+You will need to learn about [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) to change the debug configurations.
 
 The configuration depends on the debug modes.
 
