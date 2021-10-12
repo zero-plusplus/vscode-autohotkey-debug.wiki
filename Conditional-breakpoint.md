@@ -98,6 +98,7 @@ a >= b                ; greater than equals
 ### `is` operator
 The is operator determines whether or not the left-hand side is related to the right-hand side.
 
+#### Basic type check
 The following is a basic type check.
 ```ahk
 a is "undefined" ; Determines whether a variable is uninitialized or not
@@ -109,6 +110,7 @@ a is "primitive" ; Determine whether it is a string or a number
 a is "object"    ; e.g. {}, [] or any other object
 ```
 
+#### Additional type check
 To apply more detailed determination, follow `:` with a word, as follows.
 ```ahk
 a is "string:alpha" ; same as `a ~= "^[a-zA-Z]+$"`. e.g. "abc"

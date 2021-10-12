@@ -235,4 +235,84 @@ This is a simple mode to debug the specified script.
     <strong>default: <code>false</code><strong>
     </td>
 </tr>
+<tr>
+    <td rowspan="2">variablesCategories</td>
+    <td>string</td>
+    <td>
+        Specifies <code>"Recommend"</code>. It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>. Also, the 0-9 deprecated variables that indicate arguments will not be displayed.
+    </td>
+</tr>
+<tr>
+    <td>array</td>
+    <td>Specify an array of <code>[Category]</code> objects with the following attributes.<br /><br />
+    This is a very complex attribute, so practical examples are provided [[here|variableCategories-examples]].</td>
+</tr>
+<tr>
+    <td><code>[Category]</code></td>
+    <td>string</td>
+    <td>An object that represents a group of variables. It has the following attributes.</td>
+</tr>
+<tr>
+    <td><code>[Category].label</code></td>
+    <td>string</td>
+    <td>The title displayed in the group.</td>
+</tr>
+<tr>
+    <td rowspan="2"><code>[Category].source</code></td>
+    <td>string</td>
+    <td>
+        Specifies <code>"Local"</code>, <code>"Global"</code>.<br /><br />
+    If you are using <a href="https://hotkeyit.github.io/v2/">AutoHotkey_H</a>, additionally you can specify <code>"Static"</code>.<br />
+    If you want to include all of them, specify <code>"*"</code>.
+    </td>
+</tr>
+<tr>
+    <td>array</td>
+    <td>Array of strings that can be specified above.</td>
+</tr>
+<tr>
+    <td><code>[Category].matchers</code></td>
+    <td>array</td>
+    <td>An array of <code>[Matcher]</code> objects with the following attributes.</td>
+</tr>
+<tr>
+    <td><code>[Matcher]</code></td>
+    <td>object</td>
+    <td>An object representing a match condition. If multiple conditions are specified, all of them will be matched or not. It has the following attributes.</td>
+</tr>
+<tr>
+    <td><code>[Matcher].method</code></td>
+    <td>string</td>
+    <td>If you want to filter variable that match the conditions, specify "exclude". Otherwise, omit this attribute or specify "include".</td>
+</tr>
+<tr>
+    <td><code>[Matcher].pattern</code></td>
+    <td>string</td>
+    <td>Regular expression patterns for variable name.</td>
+</tr>
+<tr>
+    <td><code>[Matcher].ignorecase</code></td>
+    <td>boolean</td>
+    <td>If <code>true</code>, matcher.pattern will ignore case.</td>
+</tr>
+<tr>
+    <td><code>[Matcher].type</code></td>
+    <td>string</td>
+    <td>The type name recognized by the debugger. See [[here|Conditional-breakpoint#Basic-type-check]] for details.</td>
+</tr>
+<tr>
+    <td><code>[Matcher].className</code></td>
+    <td>string</td>
+    <td>The class name recognized by the debugger. For more information, see CLASSNAME [[here|Conditional-breakpoint#Additional-type-check]].</td>
+</tr>
+<tr>
+    <td><code>[Matcher].builtin</code></td>
+    <td>boolean</td>
+    <td>Whether it is a built-in variable or not.</td>
+</tr>
+<tr>
+    <td><code>[Matcher].static</code></td>
+    <td>boolean</td>
+    <td>Whether it is a static variable or not.</td>
+</tr>
 </table>
