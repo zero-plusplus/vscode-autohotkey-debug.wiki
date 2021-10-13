@@ -246,6 +246,37 @@ This is a simple mode to debug the specified script.
     </td>
 </tr>
 <tr>
+    <td rowspan=2>useOutputDebug</td>
+    <td>boolean</td>
+    <td>
+        Whether to show OutputDebug in the debug console.
+    </td>
+</tr>
+<tr>
+    <td>object</td>
+    <td>More detailed settings. See the following properties for details.</td>
+</tr>
+<tr>
+    <td><code>useOutputDebug.category</code></td>
+    <td>string</td>
+    <td>Output message destination. Specifies <code>"stdout"</code>, <code>"stderr"</code> or <code>"console"</code></td>
+</tr>
+<tr>
+    <td><code>useOutputDebug.prefix</code></td>
+    <td>string</td>
+    <td>String to be appended to the prefix of the message.</td>
+</tr>
+<tr>
+    <td><code>useOutputDebug.suffix</code></td>
+    <td>string</td>
+    <td>String to be appended to the suffix of the message.</td>
+</tr>
+<tr>
+    <td><code>useOutputDebug.removeTrailingLinebreak</code></td>
+    <td>boolean</td>
+    <td>Remove the trailing line-break character (<code>"`r`n"</code> or <code>"`n"</code>).</td>
+</tr>
+<tr>
     <td rowspan="2">variablesCategories</td>
     <td>string</td>
     <td>

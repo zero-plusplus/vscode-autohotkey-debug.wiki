@@ -9,6 +9,7 @@ The following settings are exactly the same as in [[Launch mode]].
 * `usePerfTips`
 * `useDebugDirective`
 * `useAutoJumpToError`
+* `useOutputDebug`
 * `skipFiles`
 * `skipFunctions`
 * `extends`
