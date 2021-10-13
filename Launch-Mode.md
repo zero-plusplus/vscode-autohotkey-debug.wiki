@@ -228,6 +228,11 @@ This is a simple mode to debug the specified script.
     <td>Enable / disable [[Output directive]].</td>
 </tr>
 <tr>
+    <td><code>useDebugDirective.useClearConsoleDirective</code></td>
+    <td>boolean</td>
+    <td>Enable / disable [[ClearConsole directive]].</td>
+</tr>
+<tr>
     <td><code>useUIAVersion</code></td>
     <td>boolean</td>
     <td>If set to <code>true</code>, debugging of the <a href="https://www.autohotkey.com/docs/Program.htm#Installer_uiAccess">UIA version of AutoHotkey</a> will be possible. Unlike normal debugging, there are some limitations. Please check them [[here|About-UIA-version]].<br />
