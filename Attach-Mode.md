@@ -12,6 +12,8 @@ The following settings are exactly the same as in [[Launch mode]].
 * `skipFiles`
 * `skipFunctions`
 * `extends`
+* `suppressAnnounce`
+* `variablesCategories`
 
 The following are not supported in `attach` mode.
 * `runtimeArgs`

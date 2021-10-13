@@ -142,6 +142,11 @@ This is a simple mode to debug the specified script.
     <td>string</td>
     <td>Specifies the `name` attribute of another configuration. Inherits all attributes of the matched configuration.</td>
 </tr>
+<tr>
+    <td>suppressAnnounce</td>
+    <td>string</td>
+    <td>If <code>true</code> is specified, the debug adapter messages will not be displayed.</td>
+</tr>
 </table>
 
 # Advanced configuration
