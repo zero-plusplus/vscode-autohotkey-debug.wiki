@@ -145,7 +145,7 @@ This is a simple mode to debug the specified script.
 <tr>
     <td>suppressAnnounce</td>
     <td>string</td>
-    <td>If <code>true</code> is specified, the debug adapter messages will not be displayed.</td>
+    <td>If <code>true</code> is specified, the debug adapter messages will not be displayed. However, error messages will not be suppressed.</td>
 </tr>
 </table>
 
