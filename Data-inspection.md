@@ -9,14 +9,17 @@ You can click on it to see its children. The max number of child elements can be
 # Context menu
 The following useful actions are available in the menu that appears when you right-click on a variable.
 
-* `Add to Watch` - Add the selected variable to the watch expression
+* `View Value` - Show the string displayed in the value
 * `Copy Value` - Copy the string displayed in the value
 * `Copy as Expression` - Copy the path to the variable
+* `Add to Watch` - Add the selected variable to the watch expression
 
 The following will only appear for variables with string.
+* `View as Text` - Show the string that removed double quotation marks then escaped characters unescaped to a new editor
 * `Copy as Text` - Copy the string that removed double quotation marks then escaped characters unescaped
 
-The following will only appear for variables with number.
+The following will only appear for variables with number. Note that the conversion of numbers is done in JavaScript and may be different from the AutoHotkey conversion.
+* `View as Each Base Numbers` - Show the numbers each base
 * `Copy as Binary` - Copy with convert to binary
 * `Copy as Decimal` - Copy with convert to decimal
 * `Copy as Hex` - Copy with convert to hex
