@@ -33,4 +33,16 @@ Meta variable is enclosed in curly brackets to distinguish them from regular var
         Time taken to execute. Each suffix indicates the unit of measurement: <code>ns</code>(nanosecond), <code>ms</code>(millisecond), <code>s</code>(second).
     </td>
 </tr>
+<tr>
+    <td><code>{now}</code></td>
+    <td>
+        Current time. Same as <code>{A_Year}-{A_Mon}-{A_MDay} {A_Hour}:{A_Min}:{A_Sec}.{A_MSec}</cdoe>
+    </td>
+</tr>
+<tr>
+    <td><code>{callStackName}</code></td>
+    <td>
+         It is similar to <code>A_ThisFunc</code> in that it represents the name of the current function, and is slightly superior to the <a href="https://www.autohotkey.com/docs/Scripts.htm#auto">Auto Exec section</code> because it does not return an empty string.
+    </td>
+</tr>
 </table>
