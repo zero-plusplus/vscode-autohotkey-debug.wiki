@@ -45,4 +45,10 @@ Meta variable is enclosed in curly brackets to distinguish them from regular var
          It is similar to <code>A_ThisFunc</code> in that it represents the name of the current function, and is slightly superior to the <a href="https://www.autohotkey.com/docs/Scripts.htm#auto">Auto Exec section</code> because it does not return an empty string.
     </td>
 </tr>
+<tr>
+    <td><code>{variableCategories}</code></td>
+    <td>
+        By default, it can output <code>Local</code> and <code>Global</code> variables. If you use <code>{variableCategories[1]}</code>, you can output only specific categories. In this case, <code>Local</code> will be output.
+    </td>
+</tr>
 </table>
