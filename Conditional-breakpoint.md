@@ -16,10 +16,11 @@ operand ::= [<prefix_operator>] (<value> | <variable>)
 variable ::= (<variable_name> { "[" <operand> "]" | "." <variable_name> }) | <meta_variable>
 variable_name ::= [\w_#$@]+
 value ::= <string> | <number>
+regex ::= "/" ("\/" | [^/])+ "/" [<regex_flags>]
+regex_flags ::= "g" | "i" | "m" | "s" | "u" | "y"
 prefix_operator ::= "countof"
 comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in "
 logical_operator ::= "&&" | "||"
-
 ```
 
 # Rules
@@ -95,6 +96,12 @@ a < b                 ; less than
 a <= b                ; less than equals
 a > b                 ; greater than
 a >= b                ; greater than equals
+```
+
+### regex
+JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
+```ahk
+"abc" ~= /^A/i
 ```
 
 ### `is` operator
