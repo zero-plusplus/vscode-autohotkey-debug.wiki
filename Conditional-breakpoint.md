@@ -64,6 +64,12 @@ Expressions are not supported, so the following are invalid.
 arr[1 + 2]
 ```
 
+### regex
+JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
+```ahk
+"abc" ~= /^A/i
+```
+
 ## meta_variable
 See [[Meta variable]].
 
@@ -96,12 +102,6 @@ a < b                 ; less than
 a <= b                ; less than equals
 a > b                 ; greater than
 a >= b                ; greater than equals
-```
-
-### regex
-JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
-```ahk
-"abc" ~= /^A/i
 ```
 
 ### `is` operator
