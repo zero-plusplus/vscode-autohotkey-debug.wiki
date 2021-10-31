@@ -144,7 +144,7 @@ Determines whether the right-hand side has the key specified in the left-hand si
 "key" in object
 ```
 
-To reverse the above result, prefix `in` with `not`.
+To invert the above result, prefix `in` with `not`.
 ```ahk
 "key" not in object
 ```
