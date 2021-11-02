@@ -165,10 +165,6 @@ To invert the above result, prefix `in` with `not`.
 "key" not in object
 ```
 
-JavaScript-like regular expressions can be used for key.
-```ahk
-/^k/i in object
-```
 
 ## logical_operator
 This operators is same AutoHotkey.
