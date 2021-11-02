@@ -11,13 +11,21 @@ Debug directive's [[Output directive]] is useful in this case.
 #### Embedding value
 The log-point can embed the values of [[AutoHotkey variable|Conditional-breakpoint#variable]] and [[Meta variable]].
 This is enclosed in curly brackets, as in the following example.
-```ahk
-count: {A_Index}
-{object}
-name: {person.name}
-{{elapsedTime_s}}
+
+* `count: {A_Index}`
+* `{object}`
+* `name: {person.name}`
+* `{{elapsedTime_s}}`
+
+The output will be grouped if it contains objects. If it contains a string in addition to the object, the string will be treated as a label, as follows.
+```
+; str := "label"
+; obj := { key: "value" }
+
+{str}{obj}      ; => label
+{str}{obj}{str} ; => labellabel
+{obj}           ; => obj
+{obj}{obj}      ; => obj, obj
 ```
 
-If the value is an object, it is displayed as a group, like a [[Data inspection]]. Note that this will be output as a separate message. That is, `{primitive}{object}{primitive}` will output three messages.
-
-If you want to output curly brackets directly, prefix it with `\`. e.g. `\{notVariableName}`
+If you want to output curly brackets directly, prefix it with `\`. e.g. `\{A_ThisFunc}`, `\{{A_ThisFunc}}`
