@@ -165,6 +165,16 @@ To invert the above result, prefix `in` with `not`.
 "key" not in object
 ```
 
+### `has` operator
+Similar to the `in` operator, but does not take inheritance into account. The behavior is the same as [haskey](https://www.autohotkey.com/docs/objects/Object.htm#HasKey). Note that the order of specification is reversed.
+
+Specify an object on the left side, and a primitive value (or a variable holding it) or a JavaScript-like regular expression on the right side.
+```ahk
+object has key
+object has "key"
+object has /key/i
+```
+
 ### `contains` operator
 Searches for the value of a property it owns.
 
