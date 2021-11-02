@@ -1,4 +1,4 @@
-You can learn the basics of breakpoint [here](https://code.visualstudio.com/docs/editor/debugging#_breakpoints)
+You can learn the basics of breakpoint [here](https://code.visualstudio.com/docs/editor/debugging#_breakpoints).
 
 # Advanced breakpoint
 In addition to the normal breakpoint, the following advanced breakpoint are supported.

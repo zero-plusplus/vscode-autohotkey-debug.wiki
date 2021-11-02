@@ -1,10 +1,11 @@
 ![data-inspection](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/image/data-inspection.gif)
 
-You can check the data of the variables. Also check the type name by hovering over the variable name.
+Displays the current variables. By selecting the [[call stack]], you can see the variables at that time.
 
-If the variable is an object, the value is a `ClassName` and summary of its children. e.g. `ClassName {field: "value"}`, `Object(3) [1, 2, 3]`
+# About class name
+If the value is an object, the class name and a summary of the value will be displayed to the right of the variable name, such as `ClassName {field: "value"}`, `Object(3) [1, 2, 3]`. Note that this class name is managed by the debugger and does not necessarily correspond to `__Class` field.
 
-You can click on it to see its children. The max number of child elements can be set by [[maxChildren|Launch-Mode]] in launch.json.
+This name is used in the `is` operator for [[Conditional breakpoint|Conditional-breakpoint#is-operator]].
 
 # Context menu
 The following useful actions are available in the menu that appears when you right-click on a variable.

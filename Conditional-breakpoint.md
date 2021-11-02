@@ -5,7 +5,9 @@ Since this feature does not exist in the AutoHotkey debugger, it is handled by t
 * It takes a little time to interpret the conditions, so it is not suitable for loops that exceed several thousand. In this case, it is recommended to set the condition in the AutoHotkey script and set a normal breakpoint
 
 # Syntax
-This language is defined by BNF as follows (Same for v2). However, since this is difficult to understand this, so please refer to the rules explained in the following sections for details.
+**This syntax is a preview version and its use is subject to change.**
+
+This language is defined by [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form) as follows (Same for v2). However, since this is difficult to understand this, so please refer to the rules explained in the following sections for details.
 
 ```
 expressions ::= <expression> { <logical_operator> <expression> }
@@ -14,10 +16,11 @@ operand ::= [<prefix_operator>] (<value> | <variable>)
 variable ::= (<variable_name> { "[" <operand> "]" | "." <variable_name> }) | <meta_variable>
 variable_name ::= [\w_#$@]+
 value ::= <string> | <number>
+regex ::= "/" ("\/" | [^/])+ "/" [<regex_flags>]
+regex_flags ::= "g" | "i" | "m" | "s" | "u" | "y"
 prefix_operator ::= "countof"
 comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in "
 logical_operator ::= "&&" | "||"
-
 ```
 
 # Rules
@@ -59,6 +62,12 @@ object[variable]
 Expressions are not supported, so the following are invalid.
 ```ahk
 arr[1 + 2]
+```
+
+### regex
+JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
+```ahk
+"abc" ~= /^A/i
 ```
 
 ## meta_variable
@@ -144,7 +153,7 @@ Determines whether the right-hand side has the key specified in the left-hand si
 "key" in object
 ```
 
-To reverse the above result, prefix `in` with `not`.
+To invert the above result, prefix `in` with `not`.
 ```ahk
 "key" not in object
 ```
