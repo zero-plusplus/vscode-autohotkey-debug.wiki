@@ -170,9 +170,9 @@ Searches for the value of a property it owns.
 
 Specify an object on the left side, and a primitive value (or a variable holding it) or a JavaScript-like regular expression on the right side.
 ```ahk
-object contains key
-object contains "key"
-object contains /key/
+object contains value
+object contains "value"
+object contains /value/i
 ```
 
 ## logical_operator
