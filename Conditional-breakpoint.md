@@ -19,7 +19,7 @@ value ::= <string> | <number>
 regex ::= "/" ("\/" | [^/])+ "/" [<regex_flags>]
 regex_flags ::= "g" | "i" | "m" | "s" | "u" | "y"
 prefix_operator ::= "countof"
-comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in "
+comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in " | " contains " | " not contains "
 logical_operator ::= "&&" | "||"
 ```
 
@@ -165,6 +165,15 @@ To invert the above result, prefix `in` with `not`.
 "key" not in object
 ```
 
+### `contains` operator
+Searches for the value of a property it owns.
+
+Specify an object on the left side, and a primitive value (or a variable holding it) or a JavaScript-like regular expression on the right side.
+```ahk
+object contains key
+object contains "key"
+object contains /key/
+```
 
 ## logical_operator
 This operators is same AutoHotkey.
