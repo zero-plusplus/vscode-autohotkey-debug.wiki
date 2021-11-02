@@ -65,7 +65,14 @@ arr[1 + 2]
 ```
 
 ### regex
-JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
+Two types of regular expressions are available: AutoHotkey regular expressions and JavaScript-like regular expressions.
+
+AutoHotkey regular expressions.
+```ahk
+"abc" ~= "i)^A"
+```
+
+JavaScript-like regular expressions.
 ```ahk
 "abc" ~= /^A/i
 ```
@@ -156,6 +163,11 @@ Determines whether the right-hand side has the key specified in the left-hand si
 To invert the above result, prefix `in` with `not`.
 ```ahk
 "key" not in object
+```
+
+JavaScript-like regular expressions can be used for key.
+```ahk
+/^k/i in object
 ```
 
 ## logical_operator
