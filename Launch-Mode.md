@@ -128,11 +128,23 @@ This is a simple mode to debug the specified script.
     </td>
 </tr>
 <tr>
+    <td rowspan="2">useAnnounce</td>
+    <td>boolean</td>
+    <td>
+        Enable / disable announcements from the debug adapter.<br />
+        <strong>default: <code>true</code></strong>
+    </td>
+</tr>
+<tr>
+    <td>string</td>
+    <td>If <code>"error"</code> is specified, only errors will be displayed. If <code>"detail"</code> is specified, more detailed announcements will be displayed.</td>
+</tr>
+<tr>
     <td>skipFiles</td>
     <td>array</td>
     <td>
       <b>Note that the skipping process is technically slow, so if large loops are involved, there will be more than a few seconds of waiting time.</b><br /><br />
-      Array of absolute file paths to skip when executing steps. 
+      Array of absolute file paths to skip when executing steps.
       For detailed instructions, see [[here|skipFiles]].
     </td>
 </tr>
@@ -149,11 +161,6 @@ This is a simple mode to debug the specified script.
     <td>extends</td>
     <td>string</td>
     <td>Specifies the `name` attribute of another configuration. Inherits all attributes of the matched configuration.</td>
-</tr>
-<tr>
-    <td>suppressAnnounce</td>
-    <td>string</td>
-    <td>If <code>true</code> is specified, the debug adapter messages will not be displayed. However, error messages will not be suppressed.</td>
 </tr>
 </table>
 
