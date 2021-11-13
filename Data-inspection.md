@@ -25,6 +25,3 @@ The following will only appear for variables with number. Note that the conversi
 * `Copy as Decimal` - Copy with convert to decimal
 * `Copy as Hex` - Copy with convert to hex
 * `Copy as Scientific Notation` - Copy with convert to scientific-notation
-
-# About ClassName
- `ClassName` is used in the `is` operator for [[Conditional breakpoint]]. Note that this name is what the debug adapter is aware of and may be different from the `__Class` field.
