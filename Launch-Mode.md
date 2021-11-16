@@ -47,7 +47,7 @@ This is a simple mode to debug the specified script.
     <td>
         <strong>Most people don't need to change this setting. If you set it wrong, debugging may fail.</strong><br /><br />
         Arguments to pass to AutoHotkey.exe. You can see a description of the argument <a href="https://www.autohotkey.com/docs/Scripts.htm#cmd">here</a>, described as a Switch. However <code>"/debug"</code> will be ignored.<br />
-        <strong>default:<code>[ "/ErrorStdOut" ]</code></strong>. If possible <strong><code>[ "/ErrorStdOut=UTF-8"]</code></strong>.
+        <strong>default: <code>[ "/ErrorStdOut" ]</code></strong>. If possible <strong><code>[ "/ErrorStdOut=UTF-8"]</code></strong>.
     </td>
 </tr>
 <tr>
@@ -274,13 +274,17 @@ This is a simple mode to debug the specified script.
 <tr>
     <td><code>useOutputDebug.category</code></td>
     <td>string</td>
-    <td>Output message destination. Specifies <code>"stdout"</code>, <code>"stderr"</code> or <code>"console"</code></td>
+    <td>
+        Output message destination. Specifies <code>"stdout"</code>, <code>"stderr"</code> or <code>"console"</code><br />
+        <strong>default: <code>"stdout"</code></strong>
+    </td>
 </tr>
 <tr>
     <td><code>useOutputDebug.useTrailingLinebreak</code></td>
     <td>boolean</td>
     <td>
-        Add a trailing linebreak. If the trailing line is a linebreak, do nothing.
+        Add a trailing linebreak. If the trailing line is a linebreak, do nothing.<br />
+        <strong>default: <code>false</code></strong>
     </td>
 </tr>
 <tr>
@@ -292,8 +296,11 @@ This is a simple mode to debug the specified script.
 </tr>
 <tr>
     <td>array</td>
-    <td>Specify an array of <code>[Category]</code> objects with the following attributes.<br /><br />
-    This is a very complex attribute, so practical examples are provided [[here|variableCategories-examples]].</td>
+    <td>
+        <strong>The <code>[Category]</code> and <code>[Matcher]</code> described below is a preview version and its use may change in the future.</strong><br /><br />
+        Specify an array of <code>[Category]</code> objects with the following attributes.<br /><br />
+    This is a very complex attribute, so practical examples are provided [[here|variableCategories-examples]].
+    </td>
 </tr>
 <tr>
     <td><code>[Category]</code></td>
