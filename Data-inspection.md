@@ -7,6 +7,8 @@ The `<base>` shown in the variables view represents the [base object](https://ww
 
 This is a special name given by the debugger to distinguish it from the user-defined `base` field.
 
+So you don't need to worry about the difference between the two unless you are intentionally trying to override the `base`.
+
 This name is also valid for [[watch expression]].
 
 # About class name
