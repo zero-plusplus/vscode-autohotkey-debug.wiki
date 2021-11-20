@@ -269,7 +269,13 @@ This is a simple mode to debug the specified script.
 </tr>
 <tr>
     <td>object</td>
-    <td>More detailed settings. See the following properties for details.</td>
+    <td>
+        <strong>
+            The attribute described below is a preview version and its use may change in the future.
+        </strong><br /><br />
+
+        More detailed settings. See the following properties for details.
+    </td>
 </tr>
 <tr>
     <td><code>useOutputDebug.category</code></td>
