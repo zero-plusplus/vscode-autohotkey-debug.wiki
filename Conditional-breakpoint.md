@@ -186,7 +186,7 @@ object contains /value/i
 ```
 
 ## logical_operator
-This operators is same AutoHotkey.
+This operators is same AutoHotkey. Note, however, that parentheses are not supported, so they are always interpreted from left to right.
 ```ahk
 a == b && countof c == 3
 a == b || c == d
