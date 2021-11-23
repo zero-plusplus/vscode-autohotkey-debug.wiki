@@ -65,14 +65,19 @@ arr[1 + 2]
 ```
 
 ### regex
-Two types of regular expressions are available: AutoHotkey regular expressions and JavaScript-like regular expressions.
+Two types of regular expressions are available: AutoHotkey-like regular expressions and JavaScript regular expressions.
 
-AutoHotkey regular expressions.
+**The reason it is called AutoHotkey-like is because it is converted to a JavaScript regular expression and executed.
+Although they have many features in common, they are not fully compatible.**
+
+For this reason, some features may not be available, so if you want to check the detailed specifications, please refer to [this page](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+
+AutoHotkey-like regular expressions. Currently it is only supported on the right side of the `~=` operator.
 ```ahk
 "abc" ~= "i)^A"
 ```
 
-JavaScript-like regular expressions.
+JavaScript regular expressions. Currently it is supported on the right side of the `~=`, `has` and `contains` operator.
 ```ahk
 "abc" ~= /^A/i
 ```
