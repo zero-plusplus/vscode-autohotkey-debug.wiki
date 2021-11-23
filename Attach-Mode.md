@@ -13,7 +13,7 @@ The following settings are exactly the same as in [[Launch mode]].
 * `skipFiles`
 * `skipFunctions`
 * `extends`
-* `suppressAnnounce`
+* `useAnnounce`
 * `variablesCategories`
 
 The following are not supported in `attach` mode.
