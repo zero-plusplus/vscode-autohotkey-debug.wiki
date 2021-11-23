@@ -118,7 +118,7 @@ The is operator determines whether or not the left-hand side is related to the r
 The following is a basic type check.
 ```ahk
 a is "undefined" ; Determines whether a variable is uninitialized or not
-a is "string"    ; e.g. "string"
+a is "string"    ; e.g. "abc"
 a is "number"    ; e.g. 123, 123.456, 0x123 or 123e+4
 a is "integer"   ; or "int". e.g. 123
 a is "float"     ; e.g. 123.456
