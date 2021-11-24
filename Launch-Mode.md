@@ -294,7 +294,7 @@ This is a simple mode to debug the specified script.
     </td>
 </tr>
 <tr>
-    <td rowspan="2">variablesCategories</td>
+    <td rowspan="2">variableCategories</td>
     <td>string</td>
     <td>
         Specifies <code>"recommend"</code>. It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>. Also, the 0-9 deprecated variables that indicate arguments will not be displayed.

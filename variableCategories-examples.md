@@ -1,20 +1,12 @@
 # Categorize customary constant variables
 ```js
-"variablesCategories": [
-    "label": "Constant",
-    "source": "Global",
-    "matchers": [
-        {
-          "pattern": "^[A-Z_]+$",
-          "ignorecase": false,
-        }
-    ],
+"variableCategories": [
 ],
 ```
 
 # Categorize only built-in classes
 ```js
-"variablesCategories": [
+"variableCategories": [
     {
         "label": "Built-in Classes",
         "source": "Global",
@@ -30,7 +22,7 @@
 
 # [v2] Categorize only built-in global functions
 ```js
-"variablesCategories": [
+"variableCategories": [
     {
         "label": "Built-in Func",
         "source": "Global",
