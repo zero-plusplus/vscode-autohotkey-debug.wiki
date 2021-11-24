@@ -297,7 +297,7 @@ This is a simple mode to debug the specified script.
     <td rowspan="2">variablesCategories</td>
     <td>string</td>
     <td>
-        Specifies <code>"Recommend"</code>. It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>. Also, the 0-9 deprecated variables that indicate arguments will not be displayed.
+        Specifies <code>"recommend"</code>. It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>. Also, the 0-9 deprecated variables that indicate arguments will not be displayed.
     </td>
 </tr>
 <tr>
@@ -349,12 +349,12 @@ This is a simple mode to debug the specified script.
 <tr>
     <td><code>[Matcher].pattern</code></td>
     <td>string</td>
-    <td>Regular expression patterns for variable name.</td>
+    <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions">JavaScript RegExp patterns</a> for variable name.</td>
 </tr>
 <tr>
     <td><code>[Matcher].ignorecase</code></td>
     <td>boolean</td>
-    <td>If <code>true</code>, matcher.pattern will ignore case.</td>
+    <td>If <code>true</code>, <code>[Matcher].pattern</code> will ignore case.</td>
 </tr>
 <tr>
     <td><code>[Matcher].type</code></td>
