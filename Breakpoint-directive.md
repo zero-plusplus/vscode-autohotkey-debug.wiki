@@ -2,7 +2,7 @@
 
 **See [[Debug directive]] for notes**.
 
-This directory behaves the same as if you set a breakpoint on the UI.
+This directive behaves the same as if you set a breakpoint on the UI.
 
 # Syntax
 This extension recognizes comments that follow the following rules as Breakpoint directive.
