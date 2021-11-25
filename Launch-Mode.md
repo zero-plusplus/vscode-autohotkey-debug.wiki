@@ -385,4 +385,9 @@ This is a simple mode to debug the specified script.
     <td>boolean</td>
     <td>Whether it is a static variable or not.</td>
 </tr>
+<tr>
+    <td><code>[Matcher].borrowMatchers</code></td>
+    <td>string</td>
+    <td>Specify the <code>label</code> of another <code>[Category]</code> that has the matcher you want to reuse.</td>
+</tr>
 </table>
