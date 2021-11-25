@@ -332,6 +332,15 @@ This is a simple mode to debug the specified script.
     <td>Array of strings that can be specified above.</td>
 </tr>
 <tr>
+    <td rowspan="2"><code>[Category].hidden</code></td>
+    <td>boolean</td>
+    <td>Show / hide category.</td>
+</tr>
+<tr>
+    <td>string</td>
+    <td>Specifies <code>"auto"</code>. In this case, the category will be hidden if the variable to be displayed in category is 0.</td>
+</tr>
+<tr>
     <td><code>[Category].matchers</code></td>
     <td>array</td>
     <td>An array of <code>[Matcher]</code> objects with the following attributes.</td>
