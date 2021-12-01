@@ -331,7 +331,6 @@ This is a simple mode to debug the specified script.
     <td>
         Specifies <code>"Local"</code>, <code>"Global"</code>.<br /><br />
     If you are using <a href="https://hotkeyit.github.io/v2/">AutoHotkey_H</a>, additionally you can specify <code>"Static"</code>.<br />
-    If you want to include all of them, specify <code>"*"</code>.
     </td>
 </tr>
 <tr>
