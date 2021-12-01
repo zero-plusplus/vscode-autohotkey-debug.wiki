@@ -348,6 +348,18 @@ This is a simple mode to debug the specified script.
     <td>Specifies <code>"auto"</code>. In this case, the category will be hidden if the variable to be displayed in category is 0.</td>
 </tr>
 <tr>
+    <td><code>[Category].noduplicate</code></td>
+    <td>string</td>
+    <td>
+        Disallow / allow duplication with variables of different categories that have the same <code>source</code>.
+        <br /><br />
+        <strong>
+            This attribute can only be set for one of the categories that have the same <code>source</code>.
+            Also, this attribute does not work if an array is specified in the <code>source</code> attribute.
+        </strong>
+    </td>
+</tr>
+<tr>
     <td><code>[Category].matchers</code></td>
     <td>array</td>
     <td>An array of <code>[Matcher]</code> objects with the following attributes.</td>
