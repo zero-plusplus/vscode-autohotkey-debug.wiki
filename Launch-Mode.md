@@ -270,9 +270,7 @@ This is a simple mode to debug the specified script.
 <tr>
     <td rowspan=2>useOutputDebug</td>
     <td>boolean</td>
-    <td>
-        Whether to show OutputDebug in the debug console.
-    </td>
+    <td>Whether to display OutputDebug messages in the debug console.</td>
 </tr>
 <tr>
     <td>object</td>
