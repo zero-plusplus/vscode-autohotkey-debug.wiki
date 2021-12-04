@@ -301,7 +301,9 @@ This is a simple mode to debug the specified script.
     <td rowspan="2">variableCategories</td>
     <td>string</td>
     <td>
-        Specifies <code>"recommend"</code>. It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>. Also, the 0-9 deprecated variables that indicate arguments will not be displayed.
+        Specifies <code>"recommend"</code>.
+        It divides [[data inspection]] groups into three categories: <code>Local</code>, <code>Global</code>, and <code>Built-in Global</code>.<br />
+        Note that, the <a href="https://www.autohotkey.com/docs/Variables.htm#CommandLine">0, 1, 2... variables</a> that indicate <a href="https://www.autohotkey.com/docs/Scripts.htm#cmd_args">script parametes</a> will not be displayed. Please use <a href="https://www.autohotkey.com/docs/Variables.htm#Args">A_Args</a> instead.
     </td>
 </tr>
 <tr>
