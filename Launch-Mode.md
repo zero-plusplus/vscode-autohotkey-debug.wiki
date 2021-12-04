@@ -61,7 +61,7 @@ This is a simple mode to debug the specified script.
     <td>cwd</td>
     <td>string</td>
     <td>
-        The absolute path of the current working directory. If not specified, the <code>runtime</code> directory will be set.
+        The absolute path of the current working directory. If not specified, the <code>program</code> directory will be set.
     </td>
 </tr>
 <tr>
