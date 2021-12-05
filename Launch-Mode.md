@@ -151,7 +151,7 @@ This is a simple mode to debug the specified script.
     <td>array</td>
     <td>
       <b>Note that the skipping process is technically slow, so if large loops are involved, there will be more than a few seconds of waiting time.</b><br /><br />
-      Array of absolute file paths to skip when executing steps.
+      Array of absolute file or glob pattern paths to skip when executing steps.
       For detailed instructions, see [[here|skipFiles]].
     </td>
 </tr>
