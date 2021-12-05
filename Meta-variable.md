@@ -10,7 +10,8 @@ It can be used for the following features.
     * [[Breakpoint directive]]
     * [[Output directive]]
 
-
+Meta variables with some child elements can specify the child element as in `{callstack[1].name}`.
+If the type is an array, the index start with `1`, as in AutoHotkey.
 <table>
 <tr>
     <th>Name</th>
@@ -45,38 +46,46 @@ It can be used for the following features.
     </td>
 </tr>
 <tr>
-    <td><code>{variableCategories}</code></td>
+    <td>
+        <code>{variableCategories}</code>
+    </td>
     <td>array</td>
     <td>
         By default, it can output <code>Local</code> and <code>Global</code> variables. If you use <code>{variableCategories[1]}</code>, you can output only specific categories. In this case, <code>Local</code> will be output.
     </td>
 </tr>
 <tr>
-    <td><code>{callstack}</code></td>
+    <td>
+        <code>{callstack}</code>
+    </td>
     <td>array</td>
-    <td>An array of objects with the following three properties.<br />
-    <code>N</code> is an arbitrary number, starting from <code>1</code>.</td>
+    <td>An array of objects with the following attributes.<br /></td>
 </tr>
 <tr>
-    <td><code>{callstack[N].name}</code></td>
+    <td><code>{callstack[INDEX].name}</code></td>
     <td>string</td>
-    <td>It is similar to <code>A_ThisFunc</code> in that it represents the name of the current function, and is slightly superior to the <a href="https://www.autohotkey.com/docs/Scripts.htm#auto">Auto Exec section</a></code> because it does not return an empty string.</td>
+    <td>
+        It is similar to <code>A_ThisFunc</code> in that it represents the function name, and is slightly superior to the <a href="https://www.autohotkey.com/docs/Scripts.htm#auto">Auto Exec section</a></code> because it does not return an empty string.<br />
+        Note that, the formatting is a little different, as in <code>funcName()</code>.
+    </td>
 </tr>
 <tr>
-    <td><code>{callstack[N].path}</code></td>
+    <td><code>{callstack[INDEX].path}</code></td>
     <td>string</td>
     <td>Full path of the file.</td>
 </tr>
 <tr>
-    <td><code>{callstack[N].line}</code></td>
+    <td><code>{callstack[INDEX].line}</code></td>
     <td>number</td>
     <td>Line of the file.</td>
 </tr>
 <tr>
-    <td><code>{callStackNames}</code></td>
+    <td>
+        <code>{callStackNames}</code>
+    </td>
     <td>array</td>
     <td>
-        Array of <code>callstack[N].name</code>.<br />
+        Array of <code>callstack[INDEX].name</code>.<br />
         In other words, <code>{callstackNames[1]}</code> is the same as <code>{callstack[1].name}</code>.
     </td>
 </tr>
