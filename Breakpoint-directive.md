@@ -2,10 +2,13 @@
 
 **See [[Debug directive]] for notes**.
 
-This directive behaves the same as if you set a breakpoint on the UI.
+This directive will break the script at the position. It can also be used as an [[advanced breakpoint|breakpoint#advanced-breakpoint]].
+
+Compared to [[breakpoint]] set in the UI, it is easier to move position and duplicate them.
+Also when sharing a script in a question or bug report, etc., you can also share the position where the script breaks.
 
 # Syntax
-This extension recognizes comments that follow the following rules as Breakpoint directive.
+This directive has the following syntax.
 ```md
 # Capitalization indicates the part that can be setting
 # Only spaces are allowed before directive comment
