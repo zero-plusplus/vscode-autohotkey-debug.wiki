@@ -23,11 +23,12 @@ Note that specifying a large value for `depth` will result in a significant perf
 {obj:5}
 ```
 
-The output will be grouped if it contains objects. If it contains a string in addition to the object, the string will be treated as a label, as follows.
+If the output contains more than one object, they will be grouped. If the output contains a string in addition to that, the string will be treated as a label as follows
 ```ahk
 ; str := "label"
 ; obj := { key: "value" }
 
+label{obj}      ; => label
 {str}{obj}      ; => label
 {str}{obj}{str} ; => labellabel
 {obj}           ; => obj
