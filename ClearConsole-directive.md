@@ -2,7 +2,7 @@
 
 **See [[Debug directive]] for notes**.
 
-This directive clears all debug console that were previously displayed. It will not stop the script.
+This directive clears debug console that were previously displayed. It will not break the script.
 
 # Syntax
 This directive has the following syntax.
