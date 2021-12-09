@@ -17,8 +17,14 @@ This is enclosed in curly brackets, as in the following example.
 * `name: {person.name}`
 * `{{elapsedTime_s}}`
 
-The output will be grouped if it contains objects. If it contains a string in addition to the object, the string will be treated as a label, as follows.
+If the embedded value is an object, you can specify the `depth` of the child elements to be retrieved as follows.
+Note that specifying a large value for `depth` will result in a significant performance degradation. I recommend limiting it to around `10` for AutoHotkey v1 and around `5` for v2.
+```ahk
+{obj:5}
 ```
+
+The output will be grouped if it contains objects. If it contains a string in addition to the object, the string will be treated as a label, as follows.
+```ahk
 ; str := "label"
 ; obj := { key: "value" }
 
