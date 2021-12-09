@@ -5,7 +5,7 @@ Debug directive is special comments that send commands to the debugger adapter. 
 
 The directive sets a `Hidden breakpoint` at that location. Note that this cannot be seen or changed from the UI.
 
-The following two directives are supported.
+The following directives are supported.
 * [[Breakpoint directive]]
 * [[Output directive]]
 * [[ClearConsole directive]]
