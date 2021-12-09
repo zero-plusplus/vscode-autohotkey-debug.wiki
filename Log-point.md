@@ -18,9 +18,15 @@ This is enclosed in curly brackets, as in the following example.
 * `{{elapsedTime_s}}`
 
 If the embedded value is an object, you can specify the `depth` of the child elements to be retrieved as follows.
-Note that specifying a large value for `depth` will result in a significant performance degradation. I recommend limiting it to around `10` for AutoHotkey v1 and around `5` for v2.
+Note that specifying a large value for `depth` will result in a significant performance degradation (especially v2). I recommend limiting it to around `10` for AutoHotkey v1 and around `5` for v2.
 ```ahk
 {obj:5}
+```
+
+The `depth` specification can also be used for some meta variables.
+```
+{{variableCategories:3}}
+{{variableCategories[1]:3}}
 ```
 
 If the output contains more than one object, they will be grouped. If the output contains a string in addition to that, the string will be treated as a label as follows
