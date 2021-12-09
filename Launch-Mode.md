@@ -276,7 +276,7 @@ This is a simple mode to debug the specified script.
     <td>object</td>
     <td>
         <strong>
-            The attribute described below is a preview version and its use may change in the future.
+            The attribute described below is a experimental version and its use may change in the future.
         </strong><br /><br />
         More detailed settings. See the following attributes for details.
     </td>
@@ -309,7 +309,7 @@ This is a simple mode to debug the specified script.
 <tr>
     <td>array</td>
     <td>
-        <strong>The <code>[Category]</code> and <code>[Matcher]</code> described below is a preview version and its use may change in the future.</strong><br /><br />
+        <strong>The <code>[Category]</code> and <code>[Matcher]</code> described below is a experimental version and its use may change in the future.</strong><br /><br />
         Specify an array of <code>[Category]</code> objects with the following attributes.<br /><br />
     This is a very complex attribute, so practical examples are provided [[here|variableCategories-examples]].
     </td>
