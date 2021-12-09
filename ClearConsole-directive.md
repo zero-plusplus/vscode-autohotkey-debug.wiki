@@ -5,7 +5,7 @@
 This directive clears all debug console that were previously displayed. It will not stop the script.
 
 # Syntax
-This extension recognizes comments that follow the following syntax as ClearConsole directive.
+This directive has the following syntax.
 ```md
 # Capitalization indicates the part that can be setting
 # Only spaces are allowed before directive comment

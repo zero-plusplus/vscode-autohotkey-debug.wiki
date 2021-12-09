@@ -5,7 +5,7 @@
 Similar to the [[Breakpoint directive]], but limited to [[Log point]]. Instead, a grouping feature has been added.
 
 # Syntax
-This extension recognizes comments that follow the following rules as Output directive.
+This directive has the following syntax.
 ```md
 ; @Debug-Output:GROUPING(CONDITION)[HITCONDITION] => MESSAGE
 ```
