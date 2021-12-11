@@ -8,7 +8,7 @@ What makes them different from traditional log output is that you don't have to 
 However, you need to use VSCode's UI to use this feature, so some people may prefer to embed logging process in scripts the traditional way.
 Debug directive's [[Output directive]] is useful in this case.
 
-#### Embedding value
+# Embedding value
 The log-point can embed the values of [[AutoHotkey variable|Conditional-breakpoint#variable]] and [[Meta variable]].
 This is enclosed in curly brackets, as in the following example.
 
@@ -16,19 +16,29 @@ This is enclosed in curly brackets, as in the following example.
 * `{object}`
 * `name: {person.name}`
 * `{{elapsedTime_s}}`
+* `{obj:5}`
+* `{obj["key"]}`
+* `{obj[var]}`
 
-If the embedded value is an object, you can specify the `depth` of the child elements to be retrieved as follows.
-Note that specifying a large value for `depth` will result in a significant performance degradation (especially v2). I recommend limiting it to around `10` for AutoHotkey v1 and around `5` for v2.
+## About child elements to be retrieved
+Note that if you output an object, you will not be able to access its children after leaving the function.
+
+To work around this limitation, the following format is provided to retrieve the child elements in advance.
 ```ahk
-{obj:5}
+; obj := { a: { b: { c: { d: { e: {} } } } } }
+{obj:3}
 ```
+In the above example, the number represents the `depth` of the child element to be retrieved, which in this case is up to `c`, but not its children.
 
-The `depth` specification can also be used for some meta variables.
+If you specify a large number for this `depth`, it will greatly affect the performance (especially for v2), so it is recommended to limit it to about `10` for v1 and `3` ~| `5` for v2.
+
+The `depth` specification can also be used for some [[meta variables|Meta-variable]]. Currently, only `{variableCategories}` is supported.
 ```
 {{variableCategories:3}}
 {{variableCategories[1]:3}}
 ```
 
+## About output label
 If the output contains more than one object, they will be grouped. If the output contains a string in addition to that, the string will be treated as a label as follows
 ```ahk
 ; str := "label"
