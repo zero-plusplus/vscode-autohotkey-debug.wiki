@@ -28,7 +28,7 @@ To work around this limitation, the following format is provided to retrieve the
 ; obj := { a: { b: { c: { d: { e: {} } } } } }
 {obj:3}
 ```
-In the above example, the number represents the `depth` of the child element to be retrieved, which in this case is up to `c`, but not its children.
+In the above example, the number represents the `depth` of the child element to be retrieved, which in this case is up to `c`, but not its children. If `depth` is not specified, it is treated as if 1 is specified.
 
 If you specify a large number for this `depth`, it will greatly affect the performance (especially for v2), so it is recommended to limit it to about `10` for v1 and `3` ~ `5` for v2.
 
