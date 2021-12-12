@@ -30,7 +30,7 @@ To work around this limitation, the following format is provided to retrieve the
 ```
 In the above example, the number represents the `depth` of the child element to be retrieved, which in this case is up to `c`, but not its children.
 
-If you specify a large number for this `depth`, it will greatly affect the performance (especially for v2), so it is recommended to limit it to about `10` for v1 and `3` ~| `5` for v2.
+If you specify a large number for this `depth`, it will greatly affect the performance (especially for v2), so it is recommended to limit it to about `10` for v1 and `3` ~ `5` for v2.
 
 The `depth` specification can also be used for some [[meta variables|Meta-variable]]. Currently, only `{variableCategories}` is supported.
 ```
