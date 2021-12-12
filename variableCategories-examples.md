@@ -5,7 +5,11 @@ If you set `recommend` for `variableCategories`, the following will be set.
 "variableCategories": [
     {
         "label": "Local",
-        "source": [ "Local", "Static" ],
+        "source": "Local",
+    },
+    {
+        "label": "Static",
+        "source": "Static",
     },
     {
         "label": "Global",
