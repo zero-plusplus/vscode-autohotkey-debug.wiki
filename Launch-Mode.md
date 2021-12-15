@@ -12,7 +12,6 @@ This is a simple mode to debug the specified script.
     <td>string</td>
     <td>
         The name of the settings. I recommend giving it a unique and easily understood name.<br />
-        <strong>default: <code>"AutoHotkey Debug"</code></strong>
     </td>
 </tr>
 <tr>
