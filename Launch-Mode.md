@@ -321,7 +321,7 @@ This is a simple mode to debug the specified script.
 <tr>
     <td><code>[Category].label</code></td>
     <td>string</td>
-    <td>The title displayed in the group.</td>
+    <td>The label displayed in the group.</td>
 </tr>
 <tr>
     <td rowspan="2"><code>[Category].source</code></td>
