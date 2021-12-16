@@ -19,17 +19,17 @@ This name is used in the `is` operator for [[Conditional breakpoint|Conditional-
 # Context menu
 The following useful actions are available in the menu that appears when you right-click on a variable.
 
-* `View Value` - Show the string displayed in the value
-* `Copy Value` - Copy the string displayed in the value
-* `Copy as Expression` - Copy the path to the variable
-* `Add to Watch` - Add the selected variable to the watch expression
+* `View Value` - Display the variable value displayed for data inspection to new editor
+* `Copy Value` - Copy the variable value displayed for data inspection
+* `Copy as Expression` - Copy the variable name path
+* `Add to Watch` - Add the selected variable to the [[watch expression]]
 
 The following will only appear for variables with string.
-* `View as Text` - Show the string that removed double quotation marks then escaped characters unescaped to a new editor
-* `Copy as Text` - Copy the string that removed double quotation marks then escaped characters unescaped
+* `View as Text` - Display the variable value that removed double quotation marks then escaped characters unescaped to a new editor
+* `Copy as Text` - Copy the variable value that removed double quotation marks then escaped characters unescaped
 
 The following will only appear for variables with number. Note that the conversion of numbers is done in JavaScript and may be different from the AutoHotkey conversion.
-* `View as Each Base Numbers` - Show the numbers each base
+* `View as Each Base Numbers` - Display the numbers each base
 * `Copy as Binary` - Copy with convert to binary
 * `Copy as Decimal` - Copy with convert to decimal
 * `Copy as Hex` - Copy with convert to hex
