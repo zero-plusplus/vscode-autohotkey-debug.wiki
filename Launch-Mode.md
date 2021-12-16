@@ -369,7 +369,9 @@ This is a simple mode to debug the specified script.
 <tr>
     <td><code>[Matcher].method</code></td>
     <td>string</td>
-    <td>If you want to filter variable that match the conditions, specify <code>"exclude"</code>. Otherwise, omit this attribute or specify "include".</td>
+    <td>
+        If the variable matching the condition is to be excluded, specify <code>"exclude"</code>. On the other hand, if you want to include them, specify <code>"include"</code> or omit this attribute.
+    </td>
 </tr>
 <tr>
     <td><code>[Matcher].pattern</code></td>
