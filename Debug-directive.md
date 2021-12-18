@@ -3,7 +3,7 @@
 
 Debug directive is special comments that send commands to the debugger adapter. This feature is achieved using [[Advanced breakpoint|Breakpoint#advanced-breakpoint]]. So knowledge of it may be required.
 
-The directive sets a `Hidden breakpoint` at that location. Note that this cannot be seen or changed from the UI.
+The directive sets a `HIDDEN BREAKPOINT` at that location. Note that this cannot be seen or changed from the UI.
 
 The following directives are supported.
 * [[Breakpoint directive]]
