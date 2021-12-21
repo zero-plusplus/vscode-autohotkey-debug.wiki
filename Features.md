@@ -12,3 +12,4 @@
 * [[Debug directive]] - *expreimental*
   * [[Breakpoint directive]] - *expreimental*
   * [[Output directive]] - *expreimental*
+  * [[ClearConsole directive]] - ***NEW*** *expreimental*
