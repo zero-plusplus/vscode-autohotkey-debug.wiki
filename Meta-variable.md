@@ -22,7 +22,7 @@ If the type is an array, the index start with `1`, as in AutoHotkey. However, un
     <td><code>{hitCount}</code></td>
     <td>number</td>
     <td>
-        Hit count of [[Breakpoint]]. If the [[stop reason|Call-stack#pause-reason]]</a> is not <code>BREAKPOINT</code> or <code>HIDDEN BREAKPOINT</code>, the value will be <code>-1</code>.<br />
+        Hit count of [[Breakpoint]]. If the [[pause reason|Call-stack#pause-reason]]</a> is not <code>BREAKPOINT</code> or <code>HIDDEN BREAKPOINT</code>, the value will be <code>-1</code>.<br />
         Removing a breakpoint will also discard the count.
     </td>
 </tr>
