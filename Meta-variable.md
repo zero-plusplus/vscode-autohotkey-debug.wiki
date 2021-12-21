@@ -9,6 +9,7 @@ It can be used for the following features.
 * [[Debug directive]]
     * [[Breakpoint directive]]
     * [[Output directive]]
+    * [[ClearConsole directive]]
 
 Meta variables with some child elements can specify the child element as in `{callstack[1].name}`.
 If the type is an array, the index start with `1`, as in AutoHotkey. However, unlike that, `"1"`, `0x1`, etc. are not available, only pure numbers are supported.
