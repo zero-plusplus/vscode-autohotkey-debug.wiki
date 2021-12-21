@@ -51,7 +51,8 @@ If the type is an array, the index start with `1`, as in AutoHotkey. However, un
     </td>
     <td>array</td>
     <td>
-        By default, it can output <code>Local</code> and <code>Global</code> variables. If you use <code>{variableCategories[1]}</code>, you can output only specific categories. In this case, <code>Local</code> will be output.
+        By default, it can output <code>Local</code> and <code>Global</code> variables. The output depends on how the [[variableCategories|Launch-Mode]] attribute is specified.<br /><br />
+        If you use <code>{variableCategories[1]}</code>, you can output only specific categories. In this case, <code>Local</code> will be output. However, it is not possible to specify variable as in <code>{variableCategories[1].localVar}</code>.
     </td>
 </tr>
 <tr>
