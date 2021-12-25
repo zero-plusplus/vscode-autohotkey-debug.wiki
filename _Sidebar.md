@@ -20,4 +20,5 @@
   * [[Debug directive]]
     * [[Breakpoint directive]]
     * [[Output directive]]
+    * [[ClearConsole directive]]
   * [[Known issues]]
