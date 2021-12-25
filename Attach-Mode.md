@@ -9,14 +9,18 @@ The following settings are exactly the same as in [[Launch mode]].
 * `usePerfTips`
 * `useDebugDirective`
 * `useAutoJumpToError`
+* `useOutputDebug`
 * `skipFiles`
 * `skipFunctions`
 * `extends`
+* `useAnnounce`
+* `variableCategories`
 
 The following are not supported in `attach` mode.
 * `runtimeArgs`
 * `runtimeArgs_v1`
 * `runtimeArgs_v2`
+* `cwd`
 * `args`
 * `env`
 * `useUIAVersion`

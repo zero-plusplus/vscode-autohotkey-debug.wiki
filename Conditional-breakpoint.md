@@ -5,7 +5,7 @@ Since this feature does not exist in the AutoHotkey debugger, it is handled by t
 * It takes a little time to interpret the conditions, so it is not suitable for loops that exceed several thousand. In this case, it is recommended to set the condition in the AutoHotkey script and set a normal breakpoint
 
 # Syntax
-**This syntax is a preview version and its use is subject to change.**
+**This syntax is a experimental version and its use is subject to change.**
 
 This language is defined by [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form) as follows (Same for v2). However, since this is difficult to understand this, so please refer to the rules explained in the following sections for details.
 
@@ -19,7 +19,7 @@ value ::= <string> | <number>
 regex ::= "/" ("\/" | [^/])+ "/" [<regex_flags>]
 regex_flags ::= "g" | "i" | "m" | "s" | "u" | "y"
 prefix_operator ::= "countof"
-comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in "
+comparison_operator ::= "=" | "!=" | "==" | "!==" | "~=" | "!~" | "<" | "<=" | ">" | ">=" | " is " | " is not " | " in " | " not in " | " contains " | " not contains "
 logical_operator ::= "&&" | "||"
 ```
 
@@ -65,7 +65,16 @@ arr[1 + 2]
 ```
 
 ### regex
-JavaScript-like regular expressions. Currently, it can only be used on the right side of the `~=` operator.
+Two types of regular expressions are available: AutoHotkey-like regular expressions and JavaScript regular expressions.
+
+**The reason it is called AutoHotkey-like is because it is converted to a [JavaScript regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) and executed. Although they have many features in common, they are not fully compatible.**
+
+AutoHotkey-like regular expressions. Currently it is only supported on the right side of the `~=` operator.
+```ahk
+"abc" ~= "i)^A"
+```
+
+JavaScript regular expressions. Currently it is supported on the right side of the `~=`, `has` and `contains` operator.
 ```ahk
 "abc" ~= /^A/i
 ```
@@ -107,10 +116,11 @@ a >= b                ; greater than equals
 ### `is` operator
 The is operator determines whether or not the left-hand side is related to the right-hand side.
 
+#### Basic type check
 The following is a basic type check.
 ```ahk
 a is "undefined" ; Determines whether a variable is uninitialized or not
-a is "string"    ; e.g. "string"
+a is "string"    ; e.g. "abc"
 a is "number"    ; e.g. 123, 123.456, 0x123 or 123e+4
 a is "integer"   ; or "int". e.g. 123
 a is "float"     ; e.g. 123.456
@@ -118,6 +128,7 @@ a is "primitive" ; Determine whether it is a string or a number
 a is "object"    ; e.g. {}, [] or any other object
 ```
 
+#### Additional type check
 To apply more detailed determination, follow `:` with a word, as follows.
 ```ahk
 a is "string:alpha" ; same as `a ~= "^[a-zA-Z]+$"`. e.g. "abc"
@@ -139,7 +150,7 @@ The above `a is "string:time"` is realized by [Data.parse](https://developer.moz
 
 The CLASSNAME in `a is "object:CLASSNAME"` can be checked by looking at the value of the [[Data inspection]]. Note that this is internal data of the AutoHotkey debugger and does not necessarily match the `__class` property that the instance has.
 
-To invert the above result, use `is` followed by `not`.
+To invert the above result, use after `is` with `not`.
 ```ahk
 a is not "string"
 ```
@@ -151,13 +162,43 @@ Determines whether the right-hand side has the key specified in the left-hand si
 "key" in object
 ```
 
-To invert the above result, prefix `in` with `not`.
+To invert the above result, before `in` with `not`.
 ```ahk
 "key" not in object
 ```
 
+### `has` operator
+The behavior is the same as [haskey](https://www.autohotkey.com/docs/objects/Object.htm#HasKey).
+
+Specify an object on the left side, and a primitive value (or a variable holding it) or a JavaScript regular expression on the right side.
+```ahk
+object has key
+object has "key"
+object has /key/i
+```
+
+To invert the above result, use after `has` with `not`.
+```ahk
+object has not "key"
+```
+
+### `contains` operator
+Searches for the value of a variable. The inherited values will not be searched.
+
+Specify an object on the left side, and a primitive value (or a variable holding it) or a JavaScript regular expression on the right side.
+```ahk
+object contains value
+object contains "value"
+object contains /value/i
+```
+
+To invert the above result, before `contains` with `not`.
+```ahk
+object not contains "value"
+```
+
 ## logical_operator
-This operators is same AutoHotkey.
+This operators is same AutoHotkey. Note, however, that parentheses are not supported, so they are always interpreted from left to right.
 ```ahk
 a == b && countof c == 3
 a == b || c == d

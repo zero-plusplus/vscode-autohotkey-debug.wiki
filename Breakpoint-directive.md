@@ -1,10 +1,14 @@
 ![breakpoint-directive](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/image/breakpoint-directive.gif)
 
-**This is a preview version. Specifications are subject to change. Also need to search for directive comments slows down performance at startup.**
+**See [[Debug directive]] for notes**.
 
-Set a `Hidden breakpoint` in the position of the directive. Unlike [[Breakpoint]], it is not displayed in the UI and cannot be changed.
+This directive breaks the script at the position. It can also be used as an [[advanced breakpoint|breakpoint#advanced-breakpoint]].
 
-This extension recognizes comments that follow the following rules as Breakpoint directive.
+Compared to [[breakpoint]] set in the UI, it is easier to move position and duplicate them.
+Also when sharing a script in a question or bug report, etc., you can also share the position where the script breaks.
+
+# Syntax
+This directive has the following syntax.
 ```md
 # Capitalization indicates the part that can be setting
 # Only spaces are allowed before directive comment
@@ -28,4 +32,3 @@ Everything after `@Debug-Breakpoint` is optional. The following is an example of
 ; @Debug-Breakpoint[% 10] => {A_Index}
 ; @Debug-Breakpoint("name" in person)[% 10] => {A_Index}: {person.name}
 ```
-

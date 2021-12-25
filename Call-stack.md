@@ -4,7 +4,8 @@ Displays a list of the current call stack. When selected, the variables in that 
 
 ## Pause reason
 It also displays the reason why the script is currently stopped.
-There are three stop reasons as follows.
+
+The meaning of each reason is as follows.
 * `PAUSE` - Executed pause
 * `STEP` - Executed step-into, step-out and step-over
 * `BREAKPOINT` - Hit the breakpoint

@@ -8,6 +8,7 @@ Besides the announcements from the debug adapter, you can output messages to the
 * [[Debug directive]]
   * [[Breakpoint directive]]
   * [[Output directive]]
+  * [[ClearConsole directive]]
 
 ### Message from AutoHotkey
 You can output messages from the script to the debug console in the following ways.

@@ -1,5 +1,5 @@
 For basic debugging, you can start by following the steps below.
-1. Open a file with the extension `.ahk`, `.ahk2` or `.ah2`.
+1. Open a file with the extension `ahk`, `ahk2` or `ah2`.
 2. Set [[Breakpoint]] where you want them
 3. Press `F5`
 
