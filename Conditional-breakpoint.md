@@ -150,7 +150,7 @@ The above `a is "string:time"` is realized by [Data.parse](https://developer.moz
 
 The CLASSNAME in `a is "object:CLASSNAME"` can be checked by looking at the value of the [[Data inspection]]. Note that this is internal data of the AutoHotkey debugger and does not necessarily match the `__class` property that the instance has.
 
-To invert the above result, use `is` followed by `not`.
+To invert the above result, use after `is` with `not`.
 ```ahk
 a is not "string"
 ```
@@ -162,7 +162,7 @@ Determines whether the right-hand side has the key specified in the left-hand si
 "key" in object
 ```
 
-To invert the above result, prefix `in` with `not`.
+To invert the above result, before `in` with `not`.
 ```ahk
 "key" not in object
 ```
@@ -177,6 +177,11 @@ object has "key"
 object has /key/i
 ```
 
+To invert the above result, use after `has` with `not`.
+```ahk
+object has not "key"
+```
+
 ### `contains` operator
 Searches for the value of a variable. The inherited values will not be searched.
 
@@ -185,6 +190,11 @@ Specify an object on the left side, and a primitive value (or a variable holding
 object contains value
 object contains "value"
 object contains /value/i
+```
+
+To invert the above result, before `contains` with `not`.
+```ahk
+object not contains "value"
 ```
 
 ## logical_operator
