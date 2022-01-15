@@ -29,7 +29,7 @@ The following will only appear for variables with string.
 * `Copy as Text` - Copy the variable value that removed double quotation marks then escaped characters unescaped
 
 The following will only appear for variables with number. Note that the conversion of numbers is done in JavaScript and may be different from the AutoHotkey conversion.
-* `View as Each Base Numbers` - Display the numbers each base
+* `View as Each Base Numbers` - Display the value in binary, decimal, hex, and scientific notation
 * `Copy as Binary` - Copy with convert to binary
 * `Copy as Decimal` - Copy with convert to decimal
 * `Copy as Hex` - Copy with convert to hex
