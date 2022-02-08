@@ -155,6 +155,28 @@ This is a simple mode to debug the specified script.
     </td>
 </tr>
 <tr>
+    <td rowspan="2">useLoadedScripts</td>
+    <td>boolean</td>
+    <td>
+        Enable / disable Loaded Scripts. If disabled, the debug startup time will be faster.<br />
+        <strong>default: <code>true</code></strong>
+    </td>
+</tr>
+<tr>
+    <td>object</td>
+    <td>
+        Advanced settings. See the following attributes for details.<br />
+        <strong>default: <code>true</code></strong>
+    </td>
+</tr>
+<tr>
+    <td><code>useLoadedScripts.scanImplicitLibrary</code></td>
+    <td>boolean</td>
+    <td>
+        It scans for implicitly used libraries and displays them in Loaded Scripts. However, it will slow down the start of debugging. This attribute also affects the [[debug directive]].<br />
+        <strong>default: <code>true</code></strong>
+    </td>
+<tr>
     <td>skipFunctions</td>
     <td>array</td>
     <td>
