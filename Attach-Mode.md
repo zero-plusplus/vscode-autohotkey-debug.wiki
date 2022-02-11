@@ -10,10 +10,11 @@ The following settings are exactly the same as in [[Launch mode]].
 * `useDebugDirective`
 * `useAutoJumpToError`
 * `useOutputDebug`
+* `useAnnounce`
+* `useLoadedScripts`
 * `skipFiles`
 * `skipFunctions`
 * `extends`
-* `useAnnounce`
 * `variableCategories`
 
 The following are not supported in `attach` mode.
