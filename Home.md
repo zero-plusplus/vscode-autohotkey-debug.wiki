@@ -1,18 +1,21 @@
 **This document has been written using the [DeepL translation](https://www.deepl.com/translator).**
 
+**Language**: en / [ja](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Home.ja)
+
 # Overview
-This extension is a debugger adapter for [VSCode](https://code.visualstudio.com/) that provides many advanced features in addition to the basic debugging features.
+vscode-autohotkey-debug is an [VSCode](https://code.visualstudio.com/) extension that provides basic and advanced features for debugging [AutoHotkey](https://www.autohotkey.com/).
 
-For an explanation of each feature, please go to the right menu.
+Both AutoHotkey v1 and v2 versions are supported, as well as AutoHotkey_H, which supports multi-threading.
 
-I recommend that you view them in order from top to bottom.
+See the menu on the right for a description of the features provided.
+Basically, I recommend looking at them in order from top to bottom.
 
 # Contributes
-I am currently not accepting source code contributions (i.e. Pull Request). Instead, you can report bugs and request features in Issues.
+Currently not accepting pull request, but feature requests and bug reports are accepted in [Issues](https://github.com/zero-plusplus/vscode-autohotkey-debug/issues) (GitHub account required).
 
-I usually reply by the next day.
+Basically, I can reply on the same day or the next day.
 
 # Development support
-You can support development with [donate or sponsor](https://github.com/sponsors/zero-plusplus) (Github account required).
+You can support the development through [GitHub Sponsor](https://github.com/sponsors/zero-plusplus).
 
-**Please note, that I have not setup a reward, as I am dedicated to development.**
+However, there are currently no advantages to sponsorship as no rewards are available.
