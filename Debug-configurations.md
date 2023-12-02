@@ -1,5 +1,11 @@
-You will need to learn about [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) to change the debug configurations.
+**This document has been written using the [DeepL translation](https://www.deepl.com/translator).**
 
-There are two debug modes, [[launch|Launch-Mode]] and [[attach|Attach-Mode]]. The configuration for each mode is a little different, so please refer to the respective page.
+**Language**: en / [ja](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-configurations.ja)
 
-Each attribute of the debug configuration can be set more flexibly by using [VSCode variables](https://code.visualstudio.com/docs/editor/variables-reference). I recommend that you look into that once.
+Editing launch.json can change the debugging configuration.
+
+launch.json is a jsonc (json which can contain comments) file keeping the debug configuration. Keys related to debug configurations, such as `runtime`, are called `attribute`. See [here](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) for more information.
+
+There are two debugging modes: [Launch](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Launch-Mode) and [Attach](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Attach-Mode). Each mode has slightly different attributes that can be set, so please check the respective pages.
+
+[VSCode variable](https://code.visualstudio.com/docs/editor/variables-reference) is available for the value of each attribute. It is recommended to check it once as it is so useful that it can be said to be indispensable.
