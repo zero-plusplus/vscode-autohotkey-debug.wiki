@@ -9,4 +9,4 @@ AutoHotkeyインストーラを利用してデフォルトの場所にインス�
 * v1の場合 - `C:/Program Files/AutoHotkey/AutoHotkey.exe`
 * v2の場合 - `C:/Program Files/AutoHotkey/v2/AutoHotkey.exe`
 
-しかし、ポータブル版のAutoHotkeyを利用している場合は上記以外の場所に配置することになるでしょう。その場合は[[launch.json|Debug-configurations]]の[[runtime|Launch-Mode]]属性を設定する必要があります。
+上記以外の場所にAutoHotkeyランタイムを配置したい場合は[[launch.json|Debug-configurations]]の[[runtime|Launch-Mode]]属性を設定する必要があります。
