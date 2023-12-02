@@ -1,3 +1,7 @@
+**This document has been written using the [DeepL translation](https://www.deepl.com/translator).**
+
+**Language**: en / [ja](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Installation.ja)
+
 1. Install [VSCode](https://code.visualstudio.com/). Version must be `1.63.0` or higher
 2. Install [AutoHotkey](https://www.autohotkey.com/). Recommended installer version
 3. **Install your preferred VSCode extension that supports AutoHotkey**. Basically, you can choose any extension, but in some cases there may be conflicts
