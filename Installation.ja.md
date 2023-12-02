@@ -1,7 +1,7 @@
 **言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Installation) / ja
 
 1. [VSCode](https://code.visualstudio.com/)をインストール。バージョンは`1.63.0`以上である必要があります
-2. [AutoHotkey](https://www.autohotkey.com/)インストール。(インストーラ版をおすすめします)
+2. [AutoHotkey](https://www.autohotkey.com/)インストール。インストーラ版をおすすめします
 3. **AutoHotkeyをサポートするお好みの拡張機能をインストール**。基本的にどの拡張機能を選んでもいいですが、場合によっては競合が発生する場合があります
 4. VSCodeを開き、`Ctrl + P`を押して`ext install zero-plusplus.vscode-autohotkey-debug`を入力してエンターキーを押します。通常通り[アクティビティバー](https://code.visualstudio.com/docs/getstarted/userinterface)->[拡張機能ビュー](https://code.visualstudio.com/docs/editor/extension-marketplace)からインストールすることも可能です
 
