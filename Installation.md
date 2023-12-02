@@ -9,4 +9,4 @@ Default locations specifically refer to.
 * v1 - `C:/Program Files/AutoHotkey/AutoHotkey.exe`
 * v2 - `C:/Program Files/AutoHotkey/v2/AutoHotkey.exe`
 
-If you want to place the AutoHotkey runtime in a location other than the above, you need to specify the [[runtime|Launch-Mode]] attribute in [[launch.json|Debug-configurations]].
+If you want to place the AutoHotkey runtime in a location other than the above, you need to specify the [runtime](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Launch-Mode) attribute in [launch.json](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-configurations)

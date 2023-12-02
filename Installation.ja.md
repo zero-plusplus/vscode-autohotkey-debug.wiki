@@ -9,4 +9,4 @@ AutoHotkeyインストーラを利用してデフォルトの場所にインス�
 * v1の場合 - `C:/Program Files/AutoHotkey/AutoHotkey.exe`
 * v2の場合 - `C:/Program Files/AutoHotkey/v2/AutoHotkey.exe`
 
-上記以外の場所にAutoHotkeyランタイムを配置したい場合は[[launch.json|Debug-configurations]]の[[runtime|Launch-Mode]]属性を設定する必要があります。
+上記以外の場所にAutoHotkeyランタイムを配置したい場合は[launch.json](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-configurations)の[runtime](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Launch-Mode)属性を設定する必要があります。
