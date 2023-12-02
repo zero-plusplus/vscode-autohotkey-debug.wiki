@@ -1,7 +1,7 @@
 1. Install [VSCode](https://code.visualstudio.com/). Version must be `1.63.0` or higher
 2. Install [AutoHotkey](https://www.autohotkey.com/). Recommended installer version
 3. **Install your preferred VSCode extension that supports AutoHotkey**. Basically, you can choose any extension, but in some cases there may be conflicts
-4. Open VSCode, press `Ctrl + P` then type `ext install zero-plusplus.vscode-autohotkey-debug`. You can also install extensions from the sidebar as usual
+4. Open VSCode, press `Ctrl + P` then type `ext install zero-plusplus.vscode-autohotkey-debug`. You can also install extensions from the [Activity Bar](https://code.visualstudio.com/docs/getstarted/userinterface)->[Extension View](https://code.visualstudio.com/docs/editor/extension-marketplace) as usual
 
 Debugging can be started without configuration if installed to the default location using the AutoHotkey installer.
 
