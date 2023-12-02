@@ -11,8 +11,6 @@ AutoHotkey v1とv2の両バージョンの他にマルチスレッドに対応�
 # 貢献
 現在プルリクエストは受け付けていませんが、[Issues](https://github.com/zero-plusplus/vscode-autohotkey-debug/issues)にて機能リクエストやバグ報告を受け付けています。(GitHubアカウントが必要)
 
-Issuesでは多くの人と問題を共有するために英語でやり取りしてます。そのため、報告の敷居が高く感じるかもしれませんが[DeepL翻訳](https://www.deepl.com/ja/translator)を使えば問題なく会話できます(ちなみに私は英語が話せません)。
-
 基本的に当日か翌日には返信できます。
 
 # 開発サポート
