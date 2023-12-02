@@ -1,8 +1,11 @@
-For basic debugging, you can start by following the steps below.
-1. Open a file with the extension `ahk`, `ahk2` or `ah2`.
-2. Set [[Breakpoint]] where you want them
-3. Press `F5`
+**This document has been written using the [DeepL translation](https://www.deepl.com/translator).**
 
-If you want to enable more advanced features and make more detailed settings, please refer to [[Debug configurations]].
+**Language**: en / [ja](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Usage.ja)
 
-If you need to run the script without debugging, choose `Run -> Run Without Debugging` from the menu or press `Ctrl + F5`.
+1. Open a file with the extension `ahk`. In the case of v2, the extension `ahk2` or `ah2` is sometimes used
+2. Set [Breakpoint](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Breakpoint). Can also be set by pressing the `F9`
+3. Start debugging from the [Activity Bar](https://code.visualstudio.com/docs/getstarted/userinterface) -> [Debug sidebar](https://code.visualstudio.com/Docs/editor/debugging). Can also start debugging by pressing `F5`
+
+If you want to simply run the script instead of debugging it, click on the menu item `[Run]` -> `[Run Without Debugging]`. You can also press `Ctrl + F5` to get the same result.
+
+For more detailed settings, see [here](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-configurations).
