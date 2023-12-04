@@ -10,15 +10,15 @@
     <th>説明</th>
 </tr>
 <tr>
-    <td>name</td>
-    <td>string</td>
+    <td><code>name</code></td>
+    <td><i>string</i></td>
     <td>
         UI上などで表示される構成の名前。どのような構成なのかが一目でわかるように名前を付けることをおすすめします。<br />
     </td>
 </tr>
 <tr>
-    <td>type</td>
-    <td>string</td>
+    <td><code>type</code></td>
+    <td><i>string</i></td>
     <td>
         値は<code>"autohotkey"</code>で固定です。<br />
         <br />
@@ -26,8 +26,8 @@
     </td>
 </tr>
 <tr>
-    <td>request</td>
-    <td>string</td>
+    <td><code>request</code></td>
+    <td><i>string</i></td>
     <td>
         このモードを利用する場合、値は<code>"launch"</code>で固定です。<br />
         <br />
@@ -35,8 +35,8 @@
     </td>
 </tr>
 <tr>
-    <td>runtime</td>
-    <td>string</td>
+    <td><code>runtime</code></td>
+    <td><i>string</i></td>
     <td>
         AutoHotkeyランタイムのパス(拡張子は省略可能)を指定します。後述するように省略した場合は適切なランタイムが設定されるため、理由がない限り省略することをおすすめします。<br />
         <br />
