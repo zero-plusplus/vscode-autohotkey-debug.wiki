@@ -72,4 +72,13 @@
         <i>ヒント: 言語IDはAutoHotkeyをサポートする別の拡張機能で定義されています。一般的にv1は<code>ahk</code>、v2では<code>ahk2</code>や<code>ah2</code>と定義される場合が多いようです。定義されている言語IDはVSCode上の各拡張機能のページにある<code>機能のコントリビューション</code>タブの<code>言語</code>セクションで確認できます。</i>
     </td>
 </tr>
+<tr>
+    <td><code>runtimeArgs</code></td>
+    <td><i>arary</i></td>
+    <td>
+        <strong><i>注意: 目的がない限りこの値を設定する必要はありません。不正な値が指定された場合はデバッグを正しく開始できない可能性があります。</i></strong><br />
+        <br />
+        AutoHotkeyランタイムの起動引数を設定します。各引数については<a href="https://www.autohotkey.com/docs/v2/Scripts.htm#cmd">ここ</a>(公式/英語)を見てください。v1の場合は<a href="https://www.autohotkey.com/docs/Scripts.htm#cmd">こちら</a>を見てください。
+    </td>
+</tr>
 </table>
