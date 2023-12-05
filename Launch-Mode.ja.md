@@ -67,6 +67,8 @@
     <td><code>runtime_v1</code><br /><code>runtime_v2</code></td>
     <td><i>string</i></td>
     <td>
+        <strong><code>runtime</code>属性が設定されている場合はそちらが優先されます。</strong><br />
+        <br />
         <code>runtime</code>属性と同じ意味を持ちますが、拡張子に割り当てられた言語IDごとにランタイムを設定するために使用します。<code>runtime_v1</code>は拡張子に割り当てられた言語IDが<code>ahk</code>の場合に使用されます。<code>runtime_v2</code>は言語IDが<code>ahk2</code>または<code>ah2</code>の場合に使用されます。<br />
         <br />
         <i>ヒント: 言語IDはAutoHotkeyをサポートする別の拡張機能で定義されています。一般的にv1は<code>ahk</code>、v2では<code>ahk2</code>や<code>ah2</code>と定義される場合が多いようです。定義されている言語IDはVSCode上の各拡張機能のページにある<code>機能のコントリビューション</code>タブの<code>言語</code>セクションで確認できます。</i>
@@ -85,9 +87,9 @@
     <td><code>runtimeArgs_v1</code><br /><code>runtimeArgs_v2</code></td>
     <td>array</td>
     <td>
-        <code>runtimeArgs</code>属性と同じ意味を持ちますが、拡張子に割り当てられた言語IDごとにランタイムを設定するために使用します。<code>runtimeArgs_v1</code>は拡張子に割り当てられた言語IDが<code>ahk</code>の場合に使用されます。<code>runtimeArgs_v2</code>は言語IDが<code>ahk2</code>または<code>ah2</code>の場合に使用されます。<br />
+        <strong><code>runtimeArgs</code>属性が設定されている場合はそちらが優先されます。</strong><br />
         <br />
-        <i>ヒント: 言語IDについては<code>runtime_v1</code>の項目にあるヒントで説明されています。
+        <code>runtimeArgs</code>属性と同じ意味を持ちますが、<code>runtime</code>属性で指定されたAutoHotkeyランタイムのバージョンがv1の場合は<code>runtimeArgs_v1</code>を、v2の場合は<code>runtimeArgs_v2</code>の値が使用されます。
     </td>
 </tr>
 </table>
