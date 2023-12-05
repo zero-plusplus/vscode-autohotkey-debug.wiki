@@ -92,4 +92,13 @@
         <code>runtimeArgs</code>属性と同じ意味を持ちますが、<code>runtime</code>属性で指定されたAutoHotkeyランタイムのバージョンがv1の場合は<code>runtimeArgs_v1</code>を、v2の場合は<code>runtimeArgs_v2</code>の値が使用されます。
     </td>
 </tr>
+<tr>
+    <td><code>cwd</code></td>
+    <td>string</td>
+    <td>
+        現在の作業ディレクトリを表す絶対パス。<br />
+        <br />
+        <i>ヒント: <code>cwd</code>とは<code>Current Working Directory</code>の頭文字をとったもので相対パスを絶対パスに変換するために使用されるディレクトリを指します。</i>
+    </td>
+</tr>
 </table>
