@@ -93,6 +93,8 @@
     <td><code>cwd</code></td>
     <td>string</td>
     <td>
+        <blockquote><i><strong>注意:</strong> この値はAutoHotkeyスクリプトに影響を与えるものであり、<code>program</code>属性などには影響を与えません。</i></blockquote>
+        <br />
         現在の作業ディレクトリを表す絶対パス。<br />
         <br />
         <strong><i>ヒント:</strong> <code>cwd</code>とは<code>Current Working Directory</code>の頭文字をとったもので相対パスを絶対パスに変換するために使用されるディレクトリを指します。</i>
@@ -116,6 +118,15 @@
     <td>string</td>
     <td>
         <code>"9002-9010"</code>のように<code>"start-end"</code>の形式で値を指定することで複数のポートに使用許可を与えることができます。この例では<code>9002</code>から<code>9010</code>までのポートに使用許可が与えられるため、最大8つのデバッグを同時に開始することができます。
+    </td>
+</tr>
+<tr>
+    <td><code>program</code></td>
+    <td>string</td>
+    <td>
+        デバッグ対象となるファイルの絶対パス。省略時は現在開いているファイルが指定されます。<br />
+        <br />
+        <strong>既定値: <code>"${file}"</code><strong>
     </td>
 </tr>
 </table>
