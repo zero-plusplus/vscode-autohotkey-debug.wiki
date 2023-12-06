@@ -75,7 +75,7 @@
 </tr>
 <tr>
     <td><code>runtimeArgs</code></td>
-    <td><i>arary</i></td>
+    <td><i>array&lt;string&gt;</i></td>
     <td>
         <blockquote><i><strong>注意:</strong> 目的がない限りこの値を設定する必要はありません。不正な値が指定された場合はデバッグを正しく開始できない可能性があります。</i></blockquote><br />
         AutoHotkeyランタイムの起動引数を設定します。各引数については<a href="https://www.autohotkey.com/docs/v2/Scripts.htm#cmd">ここ</a>(公式/英語)を見てください。v1の場合は<a href="https://www.autohotkey.com/docs/Scripts.htm#cmd">こちら</a>を見てください。
@@ -83,7 +83,7 @@
 </tr>
 <tr>
     <td><code>runtimeArgs_v1</code><br /><code>runtimeArgs_v2</code></td>
-    <td>array</td>
+    <td><i>array&lt;string&gt;</i></td>
     <td>
         <blockquote><i><strong>注意:</strong> <code>runtimeArgs</code>属性が設定されている場合はそちらが優先されます。</i></blockquote><br />
         <code>runtimeArgs</code>属性と同じ意味を持ちますが、<code>runtime</code>属性で指定されたAutoHotkeyランタイムのバージョンがv1の場合は<code>runtimeArgs_v1</code>を、v2の場合は<code>runtimeArgs_v2</code>の値が使用されます。
@@ -91,7 +91,7 @@
 </tr>
 <tr>
     <td><code>cwd</code></td>
-    <td>string</td>
+    <td><i>string</i></td>
     <td>
         <blockquote><i><strong>注意:</strong> この値はAutoHotkeyスクリプトに影響を与えるものであり、<code>program</code>属性などには影響を与えません。</i></blockquote>
         <br />
@@ -102,7 +102,7 @@
 </tr>
 <tr>
     <td rowspan="2"><code>port</code></td>
-    <td>number</td>
+    <td><i>number</i></td>
     <td>
         <blockquote><i>注意: 問題が発生しない限りこの値を設定する必要はありません。</i></blockquote>
         <br />
@@ -115,18 +115,23 @@
     </td>
 </tr>
 <tr>
-    <td>string</td>
+    <td><i>string</i></td>
     <td>
         <code>"9002-9010"</code>のように<code>"start-end"</code>の形式で値を指定することで複数のポートに使用許可を与えることができます。この例では<code>9002</code>から<code>9010</code>までのポートに使用許可が与えられるため、最大8つのデバッグを同時に開始することができます。
     </td>
 </tr>
 <tr>
     <td><code>program</code></td>
-    <td>string</td>
+    <td><i>string</i></td>
     <td>
         デバッグ対象となるファイルの絶対パス。省略時は現在開いているファイルが指定されます。<br />
         <br />
         <strong>既定値: <code>"${file}"</code><strong>
     </td>
+</tr>
+<tr>
+    <td><code>args</code></td>
+    <td><i>array&lt;string&gt;</i></td>
+    <td><code>prgram</code>属性で指定されたスクリプトファイルに渡される引数。この値は<a href="https://www.autohotkey.com/docs/v2/Variables.htm#Args">A_Args</a>を使ってアクセスできます。</td>
 </tr>
 </table>
