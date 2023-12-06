@@ -78,7 +78,7 @@
     <td><i>array&lt;string&gt;</i></td>
     <td>
         <blockquote><i><strong>注意:</strong> 目的がない限りこの値を設定する必要はありません。不正な値が指定された場合はデバッグを正しく開始できない可能性があります。</i></blockquote><br />
-        AutoHotkeyランタイムの起動引数を設定します。各引数については<a href="https://www.autohotkey.com/docs/v2/Scripts.htm#cmd">ここ</a>(公式/英語)を見てください。v1の場合は<a href="https://www.autohotkey.com/docs/Scripts.htm#cmd">こちら</a>を見てください。
+        AutoHotkeyランタイムの起動引数を設定します。各引数については公式サイト(<a href="https://www.autohotkey.com/docs/v1/Scripts.htm#cmd">v1</a> / <a href="https://www.autohotkey.com/docs/v2/Scripts.htm#cmd">v2</a>)を参考にしてください。(公式/英語)を見てください。
     </td>
 </tr>
 <tr>
@@ -132,6 +132,13 @@
 <tr>
     <td><code>args</code></td>
     <td><i>array&lt;string&gt;</i></td>
-    <td><code>prgram</code>属性で指定されたスクリプトファイルに渡される引数。この値は<a href="https://www.autohotkey.com/docs/v2/Variables.htm#Args">A_Args</a>を使ってアクセスできます。</td>
+    <td><code>prgram</code>属性で指定されたスクリプトファイルに渡される引数。この値はA_Args(<a href="https://www.autohotkey.com/docs/v1/Variables.htm#Args">v1</a> / <a href="https://www.autohotkey.com/docs/v2/Variables.htm#Args">v2</a>)を使ってアクセスできます。</td>
+</tr>
+<tr>
+    <td><code>env</code></td>
+    <td><i>object</i></td>
+    <td>
+        スクリプト実行時にのみ適用される環境変数。この値はEnvGet(<a href="https://www.autohotkey.com/docs/v1/lib/EnvGet.htm">v1</a> / <a href="https://www.autohotkey.com/docs/v2/lib/EnvGet.htm">v2</a>)を使ってアクセスできます。
+    </td>
 </tr>
 </table>
