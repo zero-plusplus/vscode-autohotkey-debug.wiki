@@ -22,7 +22,7 @@
     <td>
         値は<code>"autohotkey"</code>で固定です。<br />
         <br />
-        <i>ヒント: この属性は使用するデバッガアダプタのIDを指定します。そして<code>autohotkey</code>はこの拡張機能で提供されるデバッガアダプタのIDです。そのため、この属性の値は常に固定です。
+        <strong><i>ヒント:</strong> この属性は使用するデバッガアダプタのIDを指定します。そして<code>autohotkey</code>はこの拡張機能で提供されるデバッガアダプタのIDです。そのため、この属性の値は常に固定です。
     </td>
 </tr>
 <tr>
@@ -31,7 +31,7 @@
     <td>
         このモードを利用する場合、値は<code>"launch"</code>で固定です。<br />
         <br />
-        <i>ヒント: この値はLaunchモードでデバッグを開始することを表します。</i>
+        <strong><i>ヒント:</strong> この値はLaunchモードでデバッグを開始することを表します。</i>
     </td>
 </tr>
 <tr>
@@ -43,7 +43,7 @@
         ■ Windowsで有効なファイル名(拡張子なし)を指定した場合<br />
         環境変数に登録されているディレクトリから値と同名(大文字小文字は区別しない)のexeファイルを検索し、見つかった場合はそのパスを設定します。見つからない場合は相対パスとして扱われます。詳しくは次の項目を見てください。<br />
         <br />
-        <i>ヒント: 環境変数にパスを登録しても目的のexeファイルを見つけられない場合は、環境変数の変更が反映されていない可能性があります。この問題はVSCodeの再起動やキャッシュの削除でも解決できない場合があります。その場合はPCを再起動することをおすすめします。</i><br />
+        <strong><i>ヒント:</strong> 環境変数にパスを登録しても目的のexeファイルを見つけられない場合は、環境変数の変更が反映されていない可能性があります。この問題はVSCodeの再起動やキャッシュの削除でも解決できない場合があります。その場合はPCを再起動することをおすすめします。</i><br />
         <br />
         ■ 相対パスを指定した場合<br />
         デフォルトのAutoHotkeyインストールディレクトリ(<code>C:/Program Files/AutoHotkey/</code>)からの相対パスとみなされます。<br />
@@ -67,19 +67,17 @@
     <td><code>runtime_v1</code><br /><code>runtime_v2</code></td>
     <td><i>string</i></td>
     <td>
-        <strong><code>runtime</code>属性が設定されている場合はそちらが優先されます。</strong><br />
-        <br />
+        <blockquote><i><strong>注意:</strong> <code>runtime</code>属性が設定されている場合はそちらが優先されます。</i></blockquote><br />
         <code>runtime</code>属性と同じ意味を持ちますが、拡張子に割り当てられた言語IDごとにランタイムを設定するために使用します。<code>runtime_v1</code>は拡張子に割り当てられた言語IDが<code>ahk</code>の場合に使用されます。<code>runtime_v2</code>は言語IDが<code>ahk2</code>または<code>ah2</code>の場合に使用されます。<br />
         <br />
-        <i>ヒント: 言語IDはAutoHotkeyをサポートする別の拡張機能で定義されています。一般的にv1は<code>ahk</code>、v2では<code>ahk2</code>や<code>ah2</code>と定義される場合が多いようです。定義されている言語IDはVSCode上の各拡張機能のページにある<code>機能のコントリビューション</code>タブの<code>言語</code>セクションで確認できます。</i>
+        <strong><i>ヒント:</strong> 言語IDはAutoHotkeyをサポートする別の拡張機能で定義されています。一般的にv1は<code>ahk</code>、v2では<code>ahk2</code>や<code>ah2</code>と定義される場合が多いようです。定義されている言語IDはVSCode上の各拡張機能のページにある<code>機能のコントリビューション</code>タブの<code>言語</code>セクションで確認できます。</i>
     </td>
 </tr>
 <tr>
     <td><code>runtimeArgs</code></td>
     <td><i>arary</i></td>
     <td>
-        <strong><i>注意: 目的がない限りこの値を設定する必要はありません。不正な値が指定された場合はデバッグを正しく開始できない可能性があります。</i></strong><br />
-        <br />
+        <blockquote><i><strong>注意:</strong> 目的がない限りこの値を設定する必要はありません。不正な値が指定された場合はデバッグを正しく開始できない可能性があります。</i></blockquote><br />
         AutoHotkeyランタイムの起動引数を設定します。各引数については<a href="https://www.autohotkey.com/docs/v2/Scripts.htm#cmd">ここ</a>(公式/英語)を見てください。v1の場合は<a href="https://www.autohotkey.com/docs/Scripts.htm#cmd">こちら</a>を見てください。
     </td>
 </tr>
@@ -87,8 +85,7 @@
     <td><code>runtimeArgs_v1</code><br /><code>runtimeArgs_v2</code></td>
     <td>array</td>
     <td>
-        <strong><code>runtimeArgs</code>属性が設定されている場合はそちらが優先されます。</strong><br />
-        <br />
+        <blockquote><i><strong>注意:</strong> <code>runtimeArgs</code>属性が設定されている場合はそちらが優先されます。</i></blockquote><br />
         <code>runtimeArgs</code>属性と同じ意味を持ちますが、<code>runtime</code>属性で指定されたAutoHotkeyランタイムのバージョンがv1の場合は<code>runtimeArgs_v1</code>を、v2の場合は<code>runtimeArgs_v2</code>の値が使用されます。
     </td>
 </tr>
@@ -98,7 +95,7 @@
     <td>
         現在の作業ディレクトリを表す絶対パス。<br />
         <br />
-        <i>ヒント: <code>cwd</code>とは<code>Current Working Directory</code>の頭文字をとったもので相対パスを絶対パスに変換するために使用されるディレクトリを指します。</i>
+        <strong><i>ヒント:</strong> <code>cwd</code>とは<code>Current Working Directory</code>の頭文字をとったもので相対パスを絶対パスに変換するために使用されるディレクトリを指します。</i>
     </td>
 </tr>
 </table>
