@@ -17,6 +17,11 @@ AutoHotkey v1とv2の両バージョンの他にマルチスレッドに対応�
 <strong><i>ヒント:</strong> また、必須ではないものの知っておくと得する情報があればこのように強調された文章が説明の文末に置かれる場合があります。</i><br />
 <br />
 
+# 外部リンクについて
+ドキュメントには次の外部リンクが含まれます。
+* AutoHotkey公式サイト (https://www.autohotkey.com/)
+* Visual Studio Code公式サイト (https://code.visualstudio.com/)
+
 # 貢献
 現在プルリクエストは受け付けていませんが、[Issues](https://github.com/zero-plusplus/vscode-autohotkey-debug/issues)にて機能リクエストやバグ報告を受け付けています。(GitHubアカウントが必要)
 
