@@ -141,4 +141,13 @@
         スクリプト実行時にのみ適用される環境変数。この値はEnvGet(<a href="https://www.autohotkey.com/docs/v1/lib/EnvGet.htm">v1</a> / <a href="https://www.autohotkey.com/docs/v2/lib/EnvGet.htm">v2</a>)を使ってアクセスできます。
     </td>
 </tr>
+<tr>
+    <td><code>stopOnEntry</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <code>true</code>を指定した場合、スクリプトを実行する前にデバッグを一時停止します。<br />
+        <br />
+        <strong>既定値: <code>false</code><strong>
+    </td>
+</tr>
 </table>
