@@ -163,4 +163,11 @@
         <strong>既定値: <code>10000</code><strong>
     </td>
 </tr>
+<tr>
+    <td><code>openFileOnExit</code></td>
+    <td><i>string</i></td>
+    <td>
+        デバッグ終了時に開くファイルの絶対パス。
+    </td>
+</tr>
 </table>
