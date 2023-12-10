@@ -151,6 +151,15 @@
     </td>
 </tr>
 <tr>
+    <td><code>skipFiles</code></td>
+    <td><i>array</i></td>
+    <td>
+        <blockquote><i><strong>注意:</strong> スキップ処理は内部的にステップイン実行を繰り返します。そのため、手動でステップ実行するよりも多くの時間を必要とする場合があります。<i></blockquote>
+        <br />
+        スキップ対象の絶対パスおよびグロブパターンからなる配列を指定します。<br />
+    </td>
+</tr>
+<tr>
     <td><code>maxChildren</code></td>
     <td><i>number</i></td>
     <td>
@@ -181,8 +190,8 @@
         <code>true</code>を指定した場合、デバッグ終了時にエラー発生元へカーソルをジャンプさせます。エラーが発生しなかった場合は何もしません。
 </tr>
 <tr>
-    <td rowspan="2">useAnnounce</td>
-    <td>boolean</td>
+    <td rowspan="2"><code>useAnnounce</code></td>
+    <td><i>boolean</i></td>
     <td>
         <code>false</code>を指定した場合はデバッグアダプタからの通知をすべて無効にします（非推奨）。<br />
         <code>true</code>を指定した場合は下記で説明される<code>"detail"</code>と同じ意味になります。<br />
@@ -191,7 +200,7 @@
     </td>
 </tr>
 <tr>
-    <td>string</td>
+    <td><i>string</i></td>
     <td>
         エラーレベルを表す以下の値を指定します。<br />
         <ul>
