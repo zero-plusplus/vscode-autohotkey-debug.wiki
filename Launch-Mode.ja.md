@@ -405,4 +405,15 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
         </table>
     </td>
 </tr>
+<tr>
+    <td><code>useUIAVersion</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <blockquote><i><strong>注意:</strong> UIAバージョンのランタイムを使ったデバッグはいくつかの<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/About-UIA-version.ja">制限</a>が発生します。</i></blockquote>
+        <br />
+        ランタイムがUIAバージョン(<a href="https://www.autohotkey.com/docs/v1/Program.htm#Installer_uiAccess">v1</a> / <a href="https://www.autohotkey.com/docs/v2/Program.htm#Installer_uiAccess">v2</a>)であることをデバッガアダプタに通知します。これによりUIAバージョンのランタイムでもデバッグが可能になります。<br />
+        <br />
+        <strong>既定値: <code>false</code><strong>
+    </td>
+</tr>
 </table>
