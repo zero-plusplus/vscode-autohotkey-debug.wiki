@@ -1,8 +1,8 @@
 **言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Launch-Mode) / ja
 
-指定したスクリプトをデバッグする基本のモードです。
+Launchモードは指定したスクリプトをデバッグする基本のモードです。
 
-# Basic configuration
+# 基本属性
 <table>
 <tr>
     <th>属性名</th>
@@ -259,7 +259,7 @@
         <table>
         <tr>
             <th>子属性名</th>
-            <th>型</th>
+            <th>型名</th>
             <th>説明</th>
         </tr>
         <tr>
@@ -274,6 +274,26 @@
             </td>
         </tr>
         </table>
+    </td>
+</tr>
+</table>
+
+# 上級者向け属性
+<table>
+<tr>
+    <th>属性名</th>
+    <th>型名</th>
+    <th>説明</th>
+</tr>
+<tr>
+    <td><code>useIntelliSenseInDebugging</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <code>false</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/IntelliSense-in-debugging.ja">デバッガによるインテリセンス</a>を無効化します。<br />
+        <br />
+        <i><strong>ヒント:</strong> <a href="https://code.visualstudio.com/docs/editor/intellisense">インテリセンス</a>をサポートする別の拡張機能を利用している場合は無効化することをおすすめします。<i><br />
+        <br />
+        <strong>既定値: <code>true</code></strong>
     </td>
 </tr>
 </table>
