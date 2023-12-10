@@ -231,4 +231,40 @@
             <li><code>"detail"</code> : 使用しているランタイムのバージョンや使用しているデバッグ構成など、より多くの情報を表示します（推奨）</li>
         </ul>
 </tr>
+<tr>
+    <td rowspan="2"><code>useLoadedScripts</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <blockquote><i><strong>注意:</strong> <code>false</code>を指定して無効化した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-directive.ja">デバッグディレクティブ</a>などの読み込んだスクリプト情報を必要とする機能も無効化されます。</i></blockquote>
+        <br />
+        <code>false</code>を指定した場合、<a href="https://code.visualstudio.com/docs/nodejs/nodejs-debugging#_access-loaded-scripts">Loaded Scripts</a>を無効化します（非推奨）。<br />
+        <br />
+        <strong>既定値: <code>true</code></strong>
+    </td>
+</tr>
+<tr>
+    <td><i>object</i></td>
+    <td>
+        次に説明される子属性を持ちます。<br />
+        <br />
+        <table>
+        <tr>
+            <th>子属性名</th>
+            <th>型</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td><code>scanImplicitLibrary</code></td>
+            <td><code>boolean</code></td>
+            <td>
+                <blockquote><i><strong>注意: </strong>この子属性はv1のランタイムを使用しているときに有効です。</i></blockquote>
+                <br />
+                <code>false</code>を指定した場合、<a href="https://www.autohotkey.com/docs/v1/lib/_Include.htm">#Include文</a>を使用せずに利用できるライブラリを解析しなくなります。<br />
+                <br />
+                <strong>既定値: <code>true</code></strong>
+            </td>
+        </tr>
+        </table>
+    </td>
+</tr>
 </table>
