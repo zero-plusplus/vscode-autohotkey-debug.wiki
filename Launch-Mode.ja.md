@@ -254,7 +254,7 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
 <tr>
     <td><i>object</i></td>
     <td>
-        次に説明される子属性を持ちます。<br />
+        以下の子属性を指定できます。<br />
         <br />
         <table>
         <tr>
@@ -264,7 +264,7 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
         </tr>
         <tr>
             <td><code>scanImplicitLibrary</code></td>
-            <td><code>boolean</code></td>
+            <td><i>boolean</i></td>
             <td>
                 <blockquote><i><strong>注意: </strong>この子属性はv1のランタイムを使用しているときに有効です。</i></blockquote>
                 <br />
@@ -294,6 +294,63 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
         <i><strong>ヒント:</strong> <a href="https://code.visualstudio.com/docs/editor/intellisense">インテリセンス</a>をサポートする別の拡張機能を利用している場合は無効化することをおすすめします。<i><br />
         <br />
         <strong>既定値: <code>true</code></strong>
+    </td>
+</tr>
+<tr>
+    <td rowspan="3"><code>usePerfTips</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <code>true</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/PerfTips.ja">PerfTips</a>を有効化します。<br />
+        <br />
+        <strong>既定値: <code>false</code></strong>
+    </td>
+</tr>
+<tr>
+    <td><i>string</i></td>
+    <td>
+        以下で説明される<code>format</code>子属性を指定する場合と同じ意味を持ちます。
+    </td>
+</tr>
+<tr>
+    <td><i>object</i></td>
+    <td>
+        以下の子属性を指定できます。<br />
+        <br />
+        <table>
+        <tr>
+            <th>子属性名</th>
+            <th>型名</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td><code>format</code></td>
+            <td><i>string</i></td>
+            <td>
+                出力するメッセージ形式。<br />
+                <a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Log-point.ja">ログポイント</a>同様に変数を埋め込むことができます。詳しくは<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Log-point.ja#embedding-value">こちら</a>を見てください。<br />
+                <br />
+                <strong>既定値: <code>"{GetMetaVar("elapsedTime_s")}s elapsed"</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>fontColor</code></td>
+            <td><i>string</i></td>
+            <td>
+                PerfTipsに適用する<a href="https://developer.mozilla.org/ja/docs/Web/CSS/color">CSSカラー</a>。<br />
+                <br />
+                <strong>既定値: <code>"gray"</code>
+            </td>
+        <tr>
+        <tr>
+            <td><code>fontStyle</code></td>
+            <td><i>string</i></td>
+            <td>
+                PerfTipsに適用する<a href="https://developer.mozilla.org/ja/docs/Web/CSS/font-style">フォントスタイル</a>。<br />
+                <br />
+                <strong>既定値: <code>"italic"</code>
+            </td>
+        <tr>
+        </table>
     </td>
 </tr>
 </table>
