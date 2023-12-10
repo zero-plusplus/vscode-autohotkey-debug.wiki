@@ -167,7 +167,17 @@
     <td><code>openFileOnExit</code></td>
     <td><i>string</i></td>
     <td>
+        <blockquote><i><strong>注意:</strong> <code>useAutoJumpToError</code>属性が機能した場合はそちらが優先されます</i></blockquote>
+        <br />
         デバッグ終了時に開くファイルの絶対パス。
     </td>
+</tr>
+<tr>
+    <td><codE>useAutoJumpToError</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <blockquote><i><strong>注意:</strong> <a href="https://www.autohotkey.com/docs/v1/AHKL_ChangeLog.htm#v1.1.36.00">1.1.36.00</a>より前のランタイムを使用している場合、実行中のエラーに対して機能しないことに注意してください。</i></blockquote>
+        <br />
+        <code>true</code>を指定した場合、デバッグ終了時にエラー発生元へカーソルをジャンプさせます。エラーが発生しなかった場合は何もしません。
 </tr>
 </table>
