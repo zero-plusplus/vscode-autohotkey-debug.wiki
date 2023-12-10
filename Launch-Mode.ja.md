@@ -353,4 +353,56 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
         </table>
     </td>
 </tr>
+<tr>
+    <td rowspan="2"><code>useDebugDirective</code></td>
+    <td>boolean</td>
+    <td>
+        <blockquote><i><strong>注意:</strong> <code>useLoadedScripts</code>属性に<code>false</code>を指定している場合、設定に関わらずこの機能が無効化されます。また、デバッグ開始前に特定のコメントを検索する関係上、デバッグの開始が若干遅くなる可能性があることに注意してください。</i></blockquote>
+        <br />
+        <code>true</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-directive">デバッグディレクティブ</a>を有効化します。<br />
+        <br />
+        <strong>既定値: <code>false</code></strong>
+    </td>
+</tr>
+<tr>
+    <td>object</td>
+    <td>
+        以下の子属性を指定できます。<br />デバッグディレクティブの各機能を個別に無効化したい場合に指定します。
+        <br />
+        <table>
+        <tr>
+            <th>子属性名</th>
+            <th>型名</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td><code>useBreakpointDirective</code></td>
+            <td><i>boolean</i></td>
+            <td>
+                <code>false</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Breakpoint-directive.ja">ブレークポイントディレクティブ</a>を無効化します。<br />
+                <br />
+                <strong>既定値: <code>true</code></strong>
+            </td>
+        </tr>
+        <tr>
+            <td><code>useOutputDirective</code></td>
+            <td><i>boolean</i></td>
+            <td>
+                <code>false</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Output-directive.ja">アウトプットディレクティブ</a>を無効化します。<br />
+                <br />
+                <strong>既定値: <code>true</code></strong>
+            </td>
+        </tr>
+        <tr>
+            <td><code>useClearConsoleDirective</code></td>
+            <td><i>boolean</i></td>
+            <td>
+                <code>false</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/ClearConsole-directive.ja">クリアコンソールディレクティブ</a>を無効化します。<br />
+                <br />
+                <strong>既定値: <code>true</code></strong>
+            </td>
+        </tr>
+        </table>
+    </td>
+</tr>
 </table>
