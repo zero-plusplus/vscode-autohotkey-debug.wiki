@@ -416,4 +416,50 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
         <strong>既定値: <code>false</code><strong>
     </td>
 </tr>
+<tr>
+    <td rowspan=2><code>useOutputDebug</code></td>
+    <td><i>boolean</i></td>
+    <td>
+        <code>false</code>を指定した場合、OutputDebug(<a href="https://www.autohotkey.com/docs/commands/OutputDebug.htm">v1</a> / <a href="https://www.autohotkey.com/docs/v2/lib/OutputDebug.htm">v2</a>)で出力されたメッセージをコンソールに表示しなくなります（非推奨）。<br />
+        <br />
+        <strong>既定値: <code>true</code>
+    </td>
+</tr>
+<tr>
+    <td><i>object</i></td>
+    <td>
+        以下の子属性を指定できます。<br />
+        <br />
+        <table>
+        <tr>
+            <th>子属性名</th>
+            <th>型名</th>
+            <th>説明</th>
+        </tr>
+        <tr>
+            <td><code>category</code></td>
+            <td><i>string</i></td>
+            <td>
+                メッセージの出力先を変更します。以下の値を指定します。<br />
+                <ul>
+                    <li><code>"stdout"</code>
+                    <li><code>"stderr"</code>
+                    <li><code>"console"</code>
+                </ul>
+                <br />
+                <strong>既定値: <code>"stderr"</code></strong>
+            </td>
+        </tr>
+        <tr>
+            <td><code>useTrailingLinebreak</code></td>
+            <td><i>boolean</i></td>
+            <td>
+                <code>true</code>を指定した場合、メッセージの末尾に改行文字を追記します。すでに改行文字が存在する場合は何もしません。<br />
+                <br />
+                <strong>既定値: <code>false</code></strong>
+            </td>
+        </tr>
+        <table>
+    </td>
+</tr>
 </table>
