@@ -459,7 +459,155 @@ Launchモードは指定したスクリプトをデバッグする基本のモ�
                 <strong>既定値: <code>false</code></strong>
             </td>
         </tr>
+        </table>
+    </td>
+</tr>
+<tr>
+    <td rowspan="2"><code>variableCategories</code></td>
+    <td><i>string</i></td>
+    <td>
+        <code>"recommand"</code>を指定した場合、<a href="https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Data-inspection.ja">データインスペクション</a>の折り畳み可能なグループ（ここではカテゴリと呼ぶ）を<code>Local</code>、<code>Global</code>に加えて<code>Built-in Global</code>を追加した3つのカテゴリに分割します。<br />
+        <br />
+        <i><strong>ヒント:</strong> 自分で定義した変数と組み込み変数を別のカテゴリに分けることができるため、目的の変数を見つけやすくなります。<i>
+    </td>
+</tr>
+<tr>
+    <td>array</td>
+    <td>
+        <blockquote><i><strong>注意:</strong> この属性の指定方法は将来的に仕様が変更される可能性があります。</i></blockquote>
+        <br />
+        以下の子属性を持つオブジェクトからなる配列を指定します。このオブジェクトは<strong><code>カテゴリオブジェクト</code></strong>と呼び、データインスペクションに表示するカテゴリを表します。<br />
+        <br />
         <table>
+        <tr>
+            <th>子属性名</td>
+            <th>型名</td>
+            <th>説明</td>
+        </tr>
+        <tr>
+            <td><code>label</code></td>
+            <td><i>string</i></td>
+            <td>
+                データインスペクションに表示されるカテゴリの名前。
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="2"><code>source</code></td>
+            <td>string</td>
+            <td>
+                カテゴリに表示するデータのソース元を表す以下の文字列を指定します。
+                <ul>
+                    <li><code>"Local"</code> : ローカル変数</li>
+                    <li><code>"Global"</code> : グローバル変数</li>
+                    <li><code>"Static"</code> : スタティック変数。AutoHotkey_Hを利用している場合にのみ指定できます。</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td><i>array</i></td>
+            <td>上記文字列からなる配列。複数のソース元を指定したい場合に使います。</td>
+        </tr>
+        <tr>
+            <td rowspan="2"><code>hidden</code></td>
+            <td>boolean</td>
+            <td>
+                <code>true</code>を指定した場合、このカテゴリを非表示にします。<br />
+                <br />
+                <strong>既定値: <code>false</code></strong>
+            </td>
+        </tr>
+        <tr>
+            <td>string</td>
+            <td>
+                <code>"auto"</code>を指定した場合、表示する変数がない時にカテゴリを非表示にします。
+            </td>
+        </tr>
+        <tr>
+            <td><code>noduplicate</code></td>
+            <td>boolean</td>
+            <td>
+                <blockquote><i><strong>注意: </strong> この子属性はカテゴリオブジェクトのいずれか1つだけに定義できます。また、<code>source</code>子属性に配列が指定されている場合は機能しません。</i></blockquote>
+                <br />
+                <code>true</code>を指定した場合、このカテゴリ内の変数は他のカテゴリと重複しなくなります。
+            </td>
+        </tr>
+        <tr>
+            <td><code>matchers</code></td>
+            <td><i>array</i></td>
+            <td>
+                以下の子属性を持つオブジェクトからなる配列を指定します。このオブジェクトは<strong><code>マッチャーオブジェクト</code></strong>と呼び、カテゴリ内に表示する変数のマッチング条件を表します。複数のマッチング条件が指定された場合はすべての条件を満たした場合にのみマッチしたと扱われます。<br />
+                <br />
+                <table>
+                    <tr>
+                        <th>子属性名</td>
+                        <th>型名</td>
+                        <th>説明</td>
+                    </tr>
+                    <tr>
+                        <td><code>method</code></td>
+                        <td><i>string</i></td>
+                        <td>
+                            以下の文字列を指定します。
+                            <ul>
+                                <li><code>"include"</code> : マッチング条件にマッチした場合、変数をカテゴリに含める</li>
+                                <li><code>"exclude"</code> : マッチング条件にマッチした場合、変数をカテゴリから除外する</li>
+                            </ul>
+                            <br />
+                            <strong>既定値: <code>"include"</code></strong>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>pattern</code></td>
+                        <td><i>string</i></td>
+                        <td>
+                            マッチング条件。指定した値は<a href="https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Regular_Expressions">JavaScriptの正規表現</a>として扱われ、変数名とマッチするかどうか判定します。
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>ignorecase</code></td>
+                        <td><i>string</i></td>
+                        <td>
+                            <code>true</code>を指定した場合、<code>pattern</code>子属性のマッチング時に大文字小文字を区別しなくなります。<br />
+                            <br />
+                            <strong>既定値: <code>false</code></strong>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>type</code></td>
+                        <td><i>string</i></td>
+                        <td>
+                            <blockquote><i><strong>注意:</strong> ここでの型名とはデバッグアダプタが認識する型名を指します。この型名はデータインスペクションから確認できます。</i></blockquote>
+                            <br />
+                            マッチング条件。指定した値は型名として扱われ、変数の型名とマッチするかどうかを判定します。
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>className</code></td>
+                        <td><i>string</i></td>
+                        <td>
+                            <blockquote><i><strong>注意:</strong> ここでのクラス名とはデバッグアダプタが認識するクラス名を指します。このクラス名はデータインスペクションから確認できます。</i></blockquote>
+                            <br />
+                            マッチング条件。指定した値はクラス名として扱われ、変数のクラス名にマッチするかどうかを判定します。
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>builtin</code></td>
+                        <td><i>boolean</i></td>
+                        <td>
+                            マッチング条件。<code>true</code>を指定した場合は組み込み変数かどうかを判定します。
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><code>static</code></td>
+                        <td><i>boolean</i></td>
+                        <td>
+                            マッチング条件。<code>true</code>を指定した場合はスタティック変数かどうかを判定します。
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        </table>
     </td>
 </tr>
 </table>
