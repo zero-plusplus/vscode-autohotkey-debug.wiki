@@ -205,6 +205,15 @@
     </td>
 </tr>
 <tr>
+    <td><code>extends</code></td>
+    <td><i>string</i></td>
+    <td>
+        <blockquote><i><strong>注意: </strong> この属性は<a href="https://code.visualstudio.com/docs/getstarted/settings#_settingsjson">settings.json</a>に記述されているデバッグ構成には対応していません。</i></blockquote>
+        <br />
+        指定した値が他のデバッグ構成の<code>name</code>属性と一致した場合（大文字小文字は区別しない）、その構成の各属性をデフォルト値として使用します。
+    </td>
+</tr>
+<tr>
     <td><codE>useAutoJumpToError</code></td>
     <td><i>boolean</i></td>
     <td>
