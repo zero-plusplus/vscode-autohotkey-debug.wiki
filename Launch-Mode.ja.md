@@ -180,4 +180,23 @@
         <br />
         <code>true</code>を指定した場合、デバッグ終了時にエラー発生元へカーソルをジャンプさせます。エラーが発生しなかった場合は何もしません。
 </tr>
+<tr>
+    <td rowspan="2">useAnnounce</td>
+    <td>boolean</td>
+    <td>
+        <code>false</code>を指定した場合はデバッグアダプタからの通知をすべて無効にします（非推奨）。<br />
+        <code>true</code>を指定した場合は下記で説明される<code>"detail"</code>と同じ意味になります。<br />
+        <br />
+        既定値: <code>true</code>
+    </td>
+</tr>
+<tr>
+    <td>string</td>
+    <td>
+        エラーレベルを表す以下の値を指定します。<br />
+        <ul>
+            <li><code>"error"</code> : エラー情報のみを通知します</li>
+            <li><code>"detail"</code> : 使用しているランタイムのバージョンや使用しているデバッグ構成など、より多くの情報を表示します（推奨）</li>
+        </ul>
+</tr>
 </table>
