@@ -1,3 +1,5 @@
+**言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Features) / ja
+
 この拡張機能は以下の機能をサポートしています。
 
 * [データインスペクション](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Data-inspection.ja)
