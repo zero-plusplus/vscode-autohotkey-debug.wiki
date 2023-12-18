@@ -44,16 +44,14 @@ A1ELLでは組み込み関数が用意されています。
 
 以下は利用できる関数の一覧です。
 
+* [Abs](#abs⭐)
+* [Ceil](#ceil⭐)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
 * [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
 
-以下は利用できる数学関数の一覧です。
-* [Abs](#abs⭐)
-
 ---
-
 
 ## Abs⭐
 ```ts
@@ -61,6 +59,15 @@ Abs(num: number) => number | ""
 ```
 
 指定した数値の絶対値を返します。数値以外が指定された場合は空文字を返します。
+
+---
+
+## Ceil⭐
+```ts
+Ceil(num: number) => number | ""
+```
+
+指定した数値に最も近い切り上げた整数値を返します。数値以外が指定された場合は空文字を返します。
 
 ---
 
