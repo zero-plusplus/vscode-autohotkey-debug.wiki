@@ -46,6 +46,7 @@ A1ELLでは組み込み関数が用意されています。
 
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
+* [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
 
 ---
@@ -65,6 +66,15 @@ IsSet(variable: any) => boolean
 ```
 
 指定された変数に値がセットされている場合は`true`を、それ以外は`false`を返します。
+
+---
+
+## ObjGetBase⭐
+```ts
+ObjGetBase(obj: object) => object | ""
+```
+
+指定した値のベースオブジェクトを返します。ベースオブジェクトが存在しない場合は空文字を返します。
 
 ---
 
