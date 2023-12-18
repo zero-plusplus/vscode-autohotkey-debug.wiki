@@ -44,8 +44,9 @@ A1ELLでは組み込み関数が用意されています。
 
 以下は利用できる関数の一覧です。
 
-* [Abs](#abs⭐)
-* [Ceil](#ceil⭐)
+* [Abs⭐](#abs⭐)
+* [Ceil⭐](#ceil⭐)
+* [Exp⭐](#exp)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
 * [ObjGetBase⭐](#objgetbase⭐)
@@ -68,6 +69,15 @@ Ceil(num: number) => number | ""
 ```
 
 指定した数値に最も近い切り上げた整数値を返します。数値以外が指定された場合は空文字を返します。
+
+---
+
+### Exp⭐
+```ts
+Exp(num: number) => number | ""
+```
+
+指定した数値を自然対数の底(e)のべき乗として計算した数値を返します。数値以外が指定された場合は空文字を返します。
 
 ---
 
