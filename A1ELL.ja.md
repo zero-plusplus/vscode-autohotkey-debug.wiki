@@ -49,6 +49,7 @@ A1ELLでは組み込み関数が用意されています。
 * [Exp⭐](#exp)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
+* [ObjCount](#objcount)
 * [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
 
@@ -99,6 +100,15 @@ IsSet(variable: any) => boolean
 
 ---
 
+## ObjCount
+```ts
+ObjCount(obj: object) => number | ""
+```
+
+指定したオブジェクトのフィールド数を返します。オブジェクト以外が指定された場合は空文字を返します。
+
+---
+
 ## ObjGetBase⭐
 ```ts
 ObjGetBase(obj: object) => object | ""
@@ -114,8 +124,3 @@ ObjHasKey(obj: object, key: string) => boolean
 ```
 
 オブジェクトに指定されたキーが存在する場合`true`を、それ以外は`false`を返します。
-
----
-
----
-
