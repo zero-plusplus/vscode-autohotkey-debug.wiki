@@ -44,7 +44,17 @@ A1ELLでは組み込み関数が用意されています。
 
 以下は利用できる関数の一覧です。
 
+* [IsSet⭐](#isset⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
+
+## IsSet⭐
+```ts
+IsSet(variable: any) => boolean
+```
+
+指定された変数に値がセットされているかどうかを判定します。セットされている場合は`true`を、そうでない場合は`false`を返します。
+
+---
 
 ## ObjHasKey⭐
 ```ts
