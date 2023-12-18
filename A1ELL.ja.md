@@ -49,6 +49,19 @@ A1ELLでは組み込み関数が用意されています。
 * [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
 
+以下は利用できる数学関数の一覧です。
+* [Abs](#abs⭐)
+
+---
+
+
+## Abs⭐
+```ts
+Abs(num: number) => number | ""
+```
+
+指定した数値の絶対値を返します。数値以外が指定された場合は空文字を返します。
+
 ---
 
 ### IsObject⭐
