@@ -1,4 +1,4 @@
-**言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Expression) / ja
+**言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL) / ja
 
 ## AELL（AutoHotkey Expression Like Language）
 AutoHotkeyデバッガは式を評価する機能を持っていません。そのため、条件付きブレークポイントやウォッチ式を実装するためには独自の評価機が必要でした。
@@ -13,5 +13,5 @@ AutoHotkeyデバッガは式を評価する機能を持っていません。そ�
 
 詳しくは以下のページを参照してください。
 
-* [v1ランタイムを使用した場合の式の仕様](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Expression.v1.ja)
-* [v2ランタイムを使用した場合の式の仕様](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Expression.v2.ja)
+* [v1ランタイムを使用した場合の式の仕様](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL.v1.ja)
+* [v2ランタイムを使用した場合の式の仕様](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL.v2.ja)
