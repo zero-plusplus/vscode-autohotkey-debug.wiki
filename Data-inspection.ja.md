@@ -9,3 +9,10 @@
 <br />
 <i><strong>ヒント:</strong> このフィールドは[AELL](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL.ja)上でアクセスできます。
 
+## クラス名について
+ここでのクラス名とはスクリプト内のクラスに定義されている`__Class`フィールドの値ではなく、デバッガが内部的に定義しているクラス名を指します。
+
+クラス名はオブジェクトを値に持つ変数名の横に表示されています。例えば`Object(3) [1, 2]`や`Object {key: "value"}`と表示されている場合は`Object`がクラス名です。
+
+<i><strong>ヒント:</strong> クラス名はlaunch.jsonの`variableCategories`属性や[AELL](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL.ja)などで求められる場合があります。</i>
+
