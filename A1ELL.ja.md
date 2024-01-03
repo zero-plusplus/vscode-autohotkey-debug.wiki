@@ -51,6 +51,7 @@ A1ELLでは組み込み関数が用意されています。
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
 * [KindOf](#kindof)
+* [Ln⭐](#ln⭐)
 * [Log⭐](#log⭐)
 * [ObjCount](#objcount)
 * [ObjGetBase⭐](#objgetbase⭐)
@@ -91,6 +92,15 @@ Floor(num: number) => number | ""
 ```
 
 指定した数値以下の最大の整数を返します。数値以外が指定された場合は空文字を返します。
+
+---
+
+### Ln⭐
+```ts
+Ln(num: number) => number | ""
+```
+
+指定した数値の自然対数を返します。数値以外が指定された場合は空文字を返します。
 
 ---
 
