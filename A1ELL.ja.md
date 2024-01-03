@@ -49,6 +49,7 @@ A1ELLでは組み込み関数が用意されています。
 * [Exp⭐](#exp)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
+* [KindOf](#kindof)
 * [ObjCount](#objcount)
 * [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
@@ -97,6 +98,15 @@ IsSet(variable: any) => boolean
 ```
 
 指定された変数に値がセットされている場合は`true`を、それ以外は`false`を返します。
+
+---
+
+## KindOf
+```ts
+KindOf(obj: object) => string | ""
+```
+
+デバッガ上で認識されている[クラス名](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Data-inspection.ja)を返します。クラス名が設定されていない場合は空文字を返します。
 
 ---
 
