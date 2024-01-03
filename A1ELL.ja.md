@@ -44,18 +44,21 @@ A1ELLでは組み込み関数が用意されています。
 
 以下は利用できる関数の一覧です。
 
+* [IsObject⭐](#isobject⭐)
+* [IsSet⭐](#isset⭐)
+* [KindOf](#kindof)
+* [ObjCount](#objcount)
+* [ObjGetBase⭐](#objgetbase⭐)
+* [ObjHasKey⭐](#objhaskey⭐)
+
+以下は数学関数の一覧です。これらは内部的にJavaScriptの[数学関数](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Math)を利用しているため、元の関数と比べて計算精度が異なる場合があります。
+
 * [Abs⭐](#abs⭐)
 * [Ceil⭐](#ceil⭐)
 * [Exp⭐](#exp⭐)
 * [Floor⭐](#floor⭐)
-* [IsObject⭐](#isobject⭐)
-* [IsSet⭐](#isset⭐)
-* [KindOf](#kindof)
 * [Ln⭐](#ln⭐)
 * [Log⭐](#log⭐)
-* [ObjCount](#objcount)
-* [ObjGetBase⭐](#objgetbase⭐)
-* [ObjHasKey⭐](#objhaskey⭐)
 
 ---
 
