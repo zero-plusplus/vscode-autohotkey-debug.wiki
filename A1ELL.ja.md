@@ -51,6 +51,7 @@ A1ELLでは組み込み関数が用意されています。
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
 * [KindOf](#kindof)
+* [Log⭐](#log⭐)
 * [ObjCount](#objcount)
 * [ObjGetBase⭐](#objgetbase⭐)
 * [ObjHasKey⭐](#objhaskey⭐)
@@ -90,6 +91,15 @@ Floor(num: number) => number | ""
 ```
 
 指定した数値以下の最大の整数を返します。数値以外が指定された場合は空文字を返します。
+
+---
+
+### Log⭐
+```ts
+Log(num: number) => number | ""
+```
+
+指定した数値の10を底とした常用対数を返します。数値以外が指定された場合は空文字を返します。
 
 ---
 
