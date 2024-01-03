@@ -46,6 +46,7 @@ A1ELLでは組み込み関数が用意されています。
 
 * [Abs⭐](#abs⭐)
 * [Ceil⭐](#ceil⭐)
+* [Exp⭐](#exp⭐)
 * [Floor⭐](#floor⭐)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
