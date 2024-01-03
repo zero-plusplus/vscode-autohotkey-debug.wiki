@@ -46,7 +46,7 @@ A1ELLでは組み込み関数が用意されています。
 
 * [Abs⭐](#abs⭐)
 * [Ceil⭐](#ceil⭐)
-* [Exp⭐](#exp)
+* [Floor⭐](#floor⭐)
 * [IsObject⭐](#isobject⭐)
 * [IsSet⭐](#isset⭐)
 * [KindOf](#kindof)
@@ -80,6 +80,15 @@ Exp(num: number) => number | ""
 ```
 
 指定した数値を自然対数の底(e)のべき乗として計算した数値を返します。数値以外が指定された場合は空文字を返します。
+
+---
+
+### Floor⭐
+```ts
+Floor(num: number) => number | ""
+```
+
+指定した数値以下の最大の整数を返します。数値以外が指定された場合は空文字を返します。
 
 ---
 
