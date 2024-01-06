@@ -8,14 +8,14 @@
 ; @Debug-Breakpoint
 ```
 
-第一引数に条件式を受け付けます。条件式には[AELL](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/AELL.ja)を指定することができますが、`[`で始まり、`]`で終わる場合は[ヒットカウントブレークポイント](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Hit-count-breakpoint.ja)と同じ条件式を指定できます。
+[条件付きブレークポイント](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Conditional-breakpoint.ja)として使いたい場合は第一引数に[条件式](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Debug-directive.ja#条件式)を指定します。
 
 ```ahk
 ; @Debug-Breakpoint a == b
 ; @Debug-Breakpoint [= 100]
 ```
 
-第二引数には条件式が真の場合にデバッグコンソールへ出力するメッセージを指定できます。また、`=>`などの文字から始まる場合、第一引数は条件式ではなくメッセージとして受け付けます。これらの細かい仕様は[アウトプットディレクティブ](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Output-directive.ja)と同様です。しかし、メッセージを出力した場合にスクリプトが停止する点のみが異なります。
+第二引数にはデバッグコンソールへ出力するメッセージを指定できます。メッセージを出力する点はログポイントと似ていますが条件式が一致する限り必ずスクリプトを停止させる点が異なります。メッセージの指定方法は[アウトプットディレクティブ](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Output-directive.ja)と同様です。
 
 ```
 ; @Debug-Breakpoint a == b, aはbと同じ値({a})です
