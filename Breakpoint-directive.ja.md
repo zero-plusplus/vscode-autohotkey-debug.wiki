@@ -1,6 +1,6 @@
 **言語**: [en](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Breakpoint-directive) / ja
 
-このディレクティブはデバッグ開始時にその位置にブレークポイントを設置します。このブレークポイントはUI上から確認することも削除することもできない点に注意してください。
+アウトプットディレクティブはデバッグ時に[ブレークポイント](https://github.com/zero-plusplus/vscode-autohotkey-debug/wiki/Breakpoint.ja)として扱われる特殊なコメントです。このブレークポイントはUI上に表示されず、変更や削除ができない点に注意してください。
 
 以下の例はUI上でブレークポイントを設置したのと同じ効果があります。
 
